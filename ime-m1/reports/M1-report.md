@@ -2,7 +2,7 @@
 
 - 日期：2026-12-31
 - 范围：A 轨（Rime / Weasel，GPL-3.0）M1：可安装发行版（NSIS 安装包 + rime-ice 预设 + 卸载）、安装/卸载端到端验证、Win32 密码框回归、许可证与数据来源清单、本地改动推送到 fork。
-- 结论：**M1 目标达成（通过）**。安装包在本机完成"静默安装 → 校验 → 静默卸载 → 校验 → 重新安装"全流程 27/27 项检查通过；安装后的发行版在全新用户配置下可正常输入中文；`ES_PASSWORD` 原生密码框与 Chromium 密码框均零组合、零候选、零学习；本地改动与 M1 交付物已在本地仓库提交到分支 `m1-baseline`（commit `bd9aa14`：Weasel 埋点；commit `ece38ff`：`ime-m1/` 脚本/报告/证据，共 31 个文件）。Fork 仓库已改名 `amber-o1/ime-windows`；**远端推送仍被 GitHub 写权限阻断**（连接器只读，返回 403 `Resource not accessible by integration`，见第 7 节与 `E://IME//push_fork.cmd`）。
+- 结论：**M1 目标达成（通过）**。安装包在本机完成"静默安装 → 校验 → 静默卸载 → 校验 → 重新安装"全流程 27/27 项检查通过；安装后的发行版在全新用户配置下可正常输入中文；`ES_PASSWORD` 原生密码框与 Chromium 密码框均零组合、零候选、零学习；本地改动与 M1 交付物已在本地仓库分支 `m1-baseline` 提交（`bd9aa14` Weasel 埋点、`ece38ff` `ime-m1/` 脚本/报告/证据、后续文档提交），并已推送到 `https://github.com/amber-o1/ime-windows` 的 `m1-baseline` 分支（相对上游 `master` 领先 4 个提交、31 个文件）。M1 六项任务（安装包、安装/卸载验证、密码框回归、许可清单、fork 推送、报告）均已闭环。
 
 ## 1. 交付物
 
@@ -71,7 +71,7 @@
 3. **升级安装**：本次测试已验证"覆盖重装"与"卸载后重装"，未做旧版本（官方 0.18.0 安装包）→ M1 的原地升级路径。
 4. **分发渠道**：安装包目前仅本地 `ime-m1/dist/`；未上传 GitHub Releases（文件 23.5MB，API 不适用）。
 5. **M0 遗留项**（不阻塞 M1）：Word/WPS、VS Code（未安装）、Windows Terminal 宿主端到端、UWP 设置搜索、RDP、多屏混合 DPI、多窗口并发 `g_api_mutex` 排队、4M 同步 Filter 延迟（依赖 M2）。
-6. **Fork 推送**：本地仓库 `ime-m0/upstream/weasel` 已在分支 `m1-baseline` 上提交两个 commit（`bd9aa14` Weasel 埋点 + `ece38ff` 加入 `ime-m1/`，相对上游 `master` 共 31 文件 / +2619 行）。**仓库已改名成功**：`https://github.com/amber-o1/ime-windows`（API 200，fork=true，default=master；旧地址 `amber-o1/weasel` 返回 301 重定向）。**但远端推送仍未成功**：WorkBuddy GitHub 连接器（amber-o1）只读，向改名后的仓库创建分支引用仍返回 `403 Resource not accessible by integration`；本机 git 直连 `github.com:443` 超时、系统代理 502、无 git 凭据。一键推送脚本已更新为 `E://IME//push_fork.cmd`（推 `https://github.com/amber-o1/ime-windows.git m1-baseline`，在可访问 GitHub 的网络下按提示登录一次即可）。注：已发布安装包内嵌的 `THIRD-PARTY-NOTICES.md` 仍写旧地址 `amber-o1/weasel`（301 重定向有效）；仓库中的源文件已更新为新地址，下次重打包生效。为保持已测试安装包哈希（`d0cb8d63…fb52`）不变，本轮未重打包。
+6. **Fork 推送（已完成）**：仓库已改名并推送成功：`https://github.com/amber-o1/ime-windows`，分支 `m1-baseline`（相对上游 `master` 4 个 commit / 31 文件：`bd9aa14` Weasel ETW 埋点、`ece38ff` `ime-m1/` 包装脚本·测试·报告·证据，以及后续文档更新提交（fork 地址、推送状态））。推送使用用户提供的 fine-grained PAT（仅 `ime-windows` 一个仓库、Contents: Read and write，7 天过期）；推送后已删除本地 token 文件，请用户在 GitHub 上 Revoke。旧地址 `amber-o1/weasel` 301 重定向到新地址。注：已发布安装包内嵌的 `THIRD-PARTY-NOTICES.md` 仍写旧地址（301 有效）；仓库源文件已是新地址，下次重打包生效。
 
 ## 8. 复现步骤
 

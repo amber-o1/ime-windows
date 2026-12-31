@@ -60,7 +60,7 @@ rime-ice 仓库整体以 **GPL-3.0-only** 发布；其词库是上述多来源�
 
 | 义务 | 触发组件 | 本包状态 |
 |---|---|---|
-| 分发二进制须提供对应源码（GPL-3.0 §6） | Weasel、rime-ice | Weasel 源码：本地 fork（待推送，见 M1-5）；rime-ice：`upstream/rime-ice@1b6b7d8f` + 上游仓库；`THIRD-PARTY-NOTICES.md` 已写明地址与补丁清单 |
+| 分发二进制须提供对应源码（GPL-3.0 §6） | Weasel、rime-ice | Weasel 源码：公开 fork `https://github.com/amber-o1/ime-windows` 分支 `m1-baseline`；rime-ice：`upstream/rime-ice@1b6b7d8f` + 上游仓库；`THIRD-PARTY-NOTICES.md` 已写明地址与补丁清单 |
 | 保留版权声明与 GPL 全文 | Weasel、rime-ice | 已随包（`LICENSE.txt`、`licenses/rime-ice-GPL-3.0.txt`） |
 | LGPL-3.0 数据文件分发 | rime-essay | 已附 `licenses/rime-essay-LGPL-3.0.txt`，文件未修改 |
 | Apache-2.0 保留许可与变更说明 | OpenCC 数据、melt_eng、melt.lua | 已附许可全文；未修改数据；变更说明：无 |
@@ -73,7 +73,7 @@ rime-ice 仓库整体以 **GPL-3.0-only** 发布；其词库是上述多来源�
 - **D1（高）腾讯词向量授权复核**：向法务确认腾讯词向量（CC BY 3.0 标注）是否允许再分发 `tencent.dict.yaml` 等衍生词表；若不允，公开版需移除/替换该词库（可保留 base/ext 等其它来源，并在 `preset` 构建脚本增加排除开关）。
 - **D2（中）华宇野风词库 / 现代汉语常用词表来源留证**：保存上游来源页/声明截图或邮件确认；无法确认时公开版改用可追溯来源词库。
 - **D3（中）rime-ice 汇编整体的 GPL-3.0-only 兼容性**：确认与各来源许可不冲突；对仅保留在内部发行版的部分在 NOTICES 中注明“内部评估版，非公开发行”。
-- **D4（中）源码对外可得**：公开分发安装包前，必须先把 Weasel 本地补丁（ETW 埋点）+ 安装脚本推到公开仓库并打 tag（当前 fork 推送待完成，见 M1-5）。
+- **D4（中）源码对外可得**：已推送 Weasel 本地补丁（ETW 埋点）+ 安装脚本到公开 fork `amber-o1/ime-windows` 分支 `m1-baseline`；公开发行前建议在此基础上打 tag 并附上对应安装包的源码说明（本轮已闭环推送，tag 建议随正式版本打）。
 - **D5（低）次要静态库全文**：若要更严格满足 BSD/MIT 的“随分发保留声明”，可在 `licenses/` 追加 glog/LevelDB/marisa-trie/yaml-cpp/Lua 的版权文本（当前仅列名+URL）。
 - **D6（低）Unicode License v3 声明**：建议在 `licenses/` 增加 Unicode License 文本并在 NOTICES 标明 Unihan 来源。
 
