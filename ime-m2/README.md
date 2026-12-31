@@ -8,6 +8,7 @@
 - **准确率**：`emoji_filter` 规则基线在 dev+test 上 130/163（+1，`xx→学习`），并把 Rime top5 中的 **38 个 emoji/符号槽位清零**；纯字符 LM 重排 **没有净收益**（4M 0 fixed/0 regressed，31M 1 fixed/2 regressed）；长句失败主要是**生成缺口**（候选池本身不含正确句子：dev+test 非标点 155 条中 32 条，仅 2 条是排序缺口）。
 - **延迟（M3 门槛②初判）**：4M ONNX 在 8 线程下 B10×L8 p95 **4.31 ms**、B20×L16 p95 **11.29 ms**（1 线程分别为 10.17 / 41.26 ms），同步集成在预算内但**当前准确率收益为零**；31M 同步不可行（1 线程 B10×L8 p95 71.9 ms、8 线程 21.3 ms），必须异步。
 - **离线解码原型（探索性）**：4M 字符 LM 驱动词典格 n-best 解码 2/57，远差于 Rime 37/57 —— 仅词典语料训出的字符 LM 不足以替代 Rime 句法模型。
+- **规则/生成修复（`fix/`，纯 Rime 配置）**：emoji 默认关闭 + `max_sentences: 3` + 5 条精确编码纠错别名 → dev+test **134/163（0.822）**（原 129/163），修复 7 条、0 回退，top5 符号槽 38→0，recall@10 123→134；详见 `reports/M2-rule-fixes.md`。
 
 ## 目录
 
@@ -17,6 +18,7 @@ ime-m2/
   tools/
     rime_dump.cpp / build_rime_dump.cmd / rime_dump.exe / rime.dll
   scripts/
+    eval_rule_patch.py      # 规则补丁离线评测
     make_eval_v2.py         # 评测集 v2 生成（basline32 + 171 条新用例）
     run_dump.py             # 调 rime_dump 导出候选（2 页 10 候选）
     build_lm_corpus.py      # 从 rime-ice 词典构建 LM 语料与词表
@@ -24,6 +26,8 @@ ime-m2/
     export_onnx.py          # 导出 ONNX fp32 + int8，并做数值一致性校验
     lm_score.py / eval_lib.py / baseline_eval.py / eval_rerank.py / bench_latency.py
     neural_decoder_proto.py # 探索性格解码原型
+  fix/
+    rime_ice.custom.yaml / custom_phrase_m2.txt   # 可部署规则修复
   data/
     eval-v2.csv / eval-v2-candidates.jsonl / baseline32.tsv / baseline32-candidates.jsonl
     lm_vocab.json / lm_words.tsv / lm_train.txt / lattice_lexicon.pkl
@@ -31,7 +35,8 @@ ime-m2/
     lm_4m.pt / lm_4m.onnx(+.data) / lm_4m_int8.onnx
     lm_31m.pt / lm_31m.onnx(+.data) / lm_31m_int8.onnx
   reports/
-    M2-report.md / baseline-eval-v2.{json,md} / rerank-eval.{json,md}
+    M2-report.md / M2-rule-fixes.md / rule-fixes-eval.{json,md}
+    baseline-eval-v2.{json,md} / rerank-eval.{json,md}
     latency-onnx.{json,md} / neural-decoder-proto.{json,md}
   logs/  # 训练与导出日志
   .venv/ # 本地虚拟环境（CUDA 无关，CPU torch/onnx/onnxruntime/pypinyin）

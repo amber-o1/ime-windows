@@ -1,0 +1,142 @@
+{
+ "cases_scored": 192,
+ "baseline": {
+  "baseline": {
+   "n": 29,
+   "pass": 23,
+   "recall10": 25,
+   "rank_found": 25,
+   "pass_rate": 0.7931,
+   "recall10_rate": 0.8621,
+   "covers_rate": 0.8621
+  },
+  "dev": {
+   "n": 67,
+   "pass": 55,
+   "recall10": 53,
+   "rank_found": 53,
+   "pass_rate": 0.8209,
+   "recall10_rate": 0.791,
+   "covers_rate": 0.791
+  },
+  "test": {
+   "n": 96,
+   "pass": 74,
+   "recall10": 70,
+   "rank_found": 70,
+   "pass_rate": 0.7708,
+   "recall10_rate": 0.7292,
+   "covers_rate": 0.7292
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 129,
+   "recall10": 123,
+   "rank_found": 123,
+   "pass_rate": 0.7914,
+   "recall10_rate": 0.7546,
+   "covers_rate": 0.7546
+  }
+ },
+ "patched": {
+  "baseline": {
+   "n": 29,
+   "pass": 25,
+   "recall10": 26,
+   "rank_found": 26,
+   "pass_rate": 0.8621,
+   "recall10_rate": 0.8966,
+   "covers_rate": 0.8966
+  },
+  "dev": {
+   "n": 67,
+   "pass": 58,
+   "recall10": 58,
+   "rank_found": 58,
+   "pass_rate": 0.8657,
+   "recall10_rate": 0.8657,
+   "covers_rate": 0.8657
+  },
+  "test": {
+   "n": 96,
+   "pass": 76,
+   "recall10": 76,
+   "rank_found": 76,
+   "pass_rate": 0.7917,
+   "recall10_rate": 0.7917,
+   "covers_rate": 0.7917
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 134,
+   "recall10": 134,
+   "rank_found": 134,
+   "pass_rate": 0.8221,
+   "recall10_rate": 0.8221,
+   "covers_rate": 0.8221
+  }
+ },
+ "fixed": [
+  "abbr2-17",
+  "mixed2-14",
+  "typo-01",
+  "typo-02",
+  "typo2-05",
+  "typo2-09",
+  "typo2-14"
+ ],
+ "regressed": [],
+ "symbol_slots_top5_before": 38,
+ "symbol_slots_top5_after": 0,
+ "fixed_detail": {
+  "abbr2-17": {
+   "input": "xx",
+   "expected": "学习",
+   "top1": "谢谢",
+   "rank": 4,
+   "category": "abbreviation"
+  },
+  "mixed2-14": {
+   "input": "TAOBAOshangmaidedongxi",
+   "expected": "TAOBAO上买的东西",
+   "top1": "TAOBAO上卖的东西",
+   "rank": 2,
+   "category": "mixed"
+  },
+  "typo-01": {
+   "input": "nihap",
+   "expected": "你好",
+   "top1": "你好",
+   "rank": 1,
+   "category": "pinyin_typo"
+  },
+  "typo-02": {
+   "input": "zhonggu",
+   "expected": "中国",
+   "top1": "中国",
+   "rank": 1,
+   "category": "pinyin_typo"
+  },
+  "typo2-05": {
+   "input": "niho",
+   "expected": "你好",
+   "top1": "你好",
+   "rank": 1,
+   "category": "pinyin_typo"
+  },
+  "typo2-09": {
+   "input": "beijin",
+   "expected": "北京",
+   "top1": "北京",
+   "rank": 1,
+   "category": "pinyin_typo"
+  },
+  "typo2-14": {
+   "input": "jintiantianqihenha",
+   "expected": "今天天气很好",
+   "top1": "今天天气很好",
+   "rank": 1,
+   "category": "pinyin_typo"
+  }
+ }
+}

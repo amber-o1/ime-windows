@@ -1,0 +1,5 @@
+中国	zhonggu
+北京	beijin
+你好	niho
+你好	nihap
+今天天气很好	jintiantianqihenha
