@@ -1,0 +1,35 @@
+﻿[16:34:40.338] === M1 install test start (admin=True) ===
+[16:34:40.353] installer: E:\WorkBuddyData\2026-12-31-10-48-41\ime-m1\dist\ime-windows-0.18.0.0-m1-setup.exe
+[16:34:40.356] install dir: E:\IME\WeaselM1
+[16:34:40.618] before: root=E:\IME\WeaselM0 dll32=True dll64=True server= userRime=False
+[16:34:40.621] --- A. silent install ---
+[16:50:08.110] === M1 install test start (admin=True) ===
+[16:50:08.124] installer: E:\WorkBuddyData\2026-12-31-10-48-41\ime-m1\dist\ime-windows-0.18.0.0-m1-setup.exe
+[16:50:08.126] install dir: E:\IME\WeaselM1
+[16:50:08.399] before: root=E:\IME\WeaselM1 dll32=True dll64=True server=E:\IME\WeaselM1\WeaselServer.exe userRime=True
+[16:50:08.402] --- A. silent install ---
+[16:50:24.804] install exit=0 elapsed=16.4s
+[16:50:26.944] after install: dir=True missing= root=E:\IME\WeaselM1 uninstall=True run= server=E:\IME\WeaselM1\WeaselServer.exe shortcuts=使用说明.lnk,卸载小狼毫.lnk,输入法设定.lnk,重新部署.lnk schema=True buildFiles=1
+[16:50:27.026] --- B. silent uninstall ---
+[16:50:34.537] uninstall exit=0 settled=True
+[16:50:35.676] after uninstall: dir=False dll32=False dll64=False root= uninstallKey=False run= server= shortcuts=False userRimeExists=True
+[16:50:35.679] --- C. reinstall final state ---
+[16:50:47.432] reinstall exit=0 elapsed=9.6s
+[16:50:47.436] final: dir=True missing= root=E:\IME\WeaselM1 server=E:\IME\WeaselM1\WeaselServer.exe shortcuts=使用说明.lnk,卸载小狼毫.lnk,输入法设定.lnk,重新部署.lnk schema=True buildFiles=1
+[16:50:47.465] CHECKS: 22/24 passed; failed=[run_value_written,deploy_build_generated]
+[16:50:47.469] === M1 install test end ===
+[17:08:21.109] === M1 install test start (admin=True) ===
+[17:08:21.124] installer: E:\WorkBuddyData\2026-12-31-10-48-41\ime-m1\dist\ime-windows-0.18.0.0-m1-setup.exe
+[17:08:21.127] install dir: E:\IME\WeaselM1
+[17:08:21.408] before: root=E:\IME\WeaselM1 dll32=True dll64=True server=E:\IME\WeaselM1\WeaselServer.exe userRime=True
+[17:08:21.410] --- A. silent install ---
+[17:08:34.709] install exit=0 elapsed=13.3s
+[17:08:36.925] after install: dir=True missing= root=E:\IME\WeaselM1 uninstall=True run= server=E:\IME\WeaselM1\WeaselServer.exe shortcuts=使用说明.lnk,卸载小狼毫.lnk,输入法设定.lnk,重新部署.lnk schema=True buildFiles=30
+[17:08:36.931] --- B. silent uninstall ---
+[17:08:41.857] uninstall exit=0 settled=True
+[17:08:43.028] after uninstall: dir=False dll32=False dll64=False root= uninstallKey=False run= server= shortcuts=False userRimeExists=True
+[17:08:43.032] --- C. reinstall final state ---
+[17:09:00.695] reinstall exit=0 elapsed=15.5s
+[17:09:00.700] final: dir=True missing= root=E:\IME\WeaselM1 server=E:\IME\WeaselM1\WeaselServer.exe shortcuts=使用说明.lnk,卸载小狼毫.lnk,输入法设定.lnk,重新部署.lnk schema=True buildFiles=30
+[17:09:00.744] CHECKS: 27/27 passed; failed=[]
+[17:09:00.747] === M1 install test end ===

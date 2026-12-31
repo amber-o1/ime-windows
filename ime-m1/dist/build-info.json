@@ -1,0 +1,12 @@
+{
+  "product_version": "0.18.0.0-m1",
+  "weasel_version": "0.18.0",
+  "build": "0",
+  "built_at": "2026-12-31T17:05:49+0800",
+  "installer": "ime-windows-0.18.0.0-m1-setup.exe",
+  "installer_bytes": 23531277,
+  "installer_sha256": "d0cb8d633b339008d911d2d517d32807895b4b53c56d64d3cd3637807a65fb52",
+  "stage_files": 243,
+  "stage_bytes": 84540199,
+  "makensis": "E:\\WorkBuddyData\\2026-12-31-10-48-41\\ime-m0\\deps\\nsis\\nsis-3.10\\Bin\\makensis.exe"
+}
