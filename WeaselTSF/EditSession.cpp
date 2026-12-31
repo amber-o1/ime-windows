@@ -2,8 +2,10 @@
 #include "WeaselTSF.h"
 #include "CandidateList.h"
 #include "ResponseParser.h"
+#include <WeaselTrace.h>
 
 STDMETHODIMP WeaselTSF::DoEditSession(TfEditCookie ec) {
+  const long long _t0 = weasel::trace::QpcNow();
   // get commit string from server
   std::wstring commit;
   weasel::Config config;
@@ -65,6 +67,12 @@ STDMETHODIMP WeaselTSF::DoEditSession(TfEditCookie ec) {
   if (!(_status.composing && _IsComposing())) {
     _UpdateUI(*context, _status);
   }
+
+  if (weasel::trace::Enabled())
+    weasel::trace::Emit("tsf_doedit",
+                        weasel::trace::UsBetween(_t0, weasel::trace::QpcNow()),
+                        static_cast<uint32_t>(commit.size()),
+                        _status.composing ? 1u : 0u, ok ? 1ULL : 0ULL);
 
   return TRUE;
 }

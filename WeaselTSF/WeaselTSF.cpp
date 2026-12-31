@@ -10,6 +10,11 @@
 #include "Compartment.h"
 #include "ResponseParser.h"
 
+// M0 latency trace: this TU instantiates the ETW provider and file sink for
+// the TSF DLL; other TUs only see the declarations in WeaselTrace.h.
+#define WEASEL_TRACE_IMPL
+#include <WeaselTrace.h>
+
 static void error_message(const WCHAR* msg) {
   static DWORD next_tick = 0;
   DWORD now = GetTickCount();

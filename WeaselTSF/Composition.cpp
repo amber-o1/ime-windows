@@ -3,6 +3,7 @@
 #include "EditSession.h"
 #include "ResponseParser.h"
 #include "CandidateList.h"
+#include <WeaselTrace.h>
 
 /* Start Composition */
 class CStartCompositionEditSession : public CEditSession {
@@ -391,12 +392,16 @@ BOOL WeaselTSF::_InsertText(com_ptr<ITfContext> pContext,
 
 void WeaselTSF::_UpdateComposition(com_ptr<ITfContext> pContext) {
   HRESULT hr;
+  const long long _t0 = weasel::trace::QpcNow();
 
   _pEditSessionContext = pContext;
 
   _pEditSessionContext->RequestEditSession(
       _tfClientId, this, TF_ES_ASYNCDONTCARE | TF_ES_READWRITE, &hr);
   _async_edit = !!(hr == TF_S_ASYNC);
+  if (weasel::trace::Enabled())
+    weasel::trace::Emit("tsf_edit", weasel::trace::UsBetween(_t0, weasel::trace::QpcNow()),
+                        _async_edit ? 1u : 0u, 0u, 0);
 }
 
 /* Composition State */

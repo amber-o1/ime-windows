@@ -12,6 +12,11 @@
 #include <regex>
 #include <rime_api.h>
 
+// M0 latency trace: this TU instantiates the ETW provider and file sink for
+// WeaselServer.exe (and any other binary that links RimeWithWeasel).
+#define WEASEL_TRACE_IMPL
+#include <WeaselTrace.h>
+
 #define TRANSPARENT_COLOR 0x00000000
 
 using namespace weasel;
@@ -271,8 +276,16 @@ BOOL RimeWithWeaselHandler::ProcessKeyEvent(KeyEvent keyEvent,
   if (m_disabled)
     return FALSE;
   RimeSessionId session_id = to_session_id(ipc_id);
+  const bool _trace = weasel::trace::Enabled();
+  const long long _tRime0 = weasel::trace::QpcNow();
   Bool handled = rime_api->process_key(session_id, keyEvent.keycode,
                                        expand_ibus_modifier(keyEvent.mask));
+  const long long _tRime1 = weasel::trace::QpcNow();
+  if (_trace)
+    weasel::trace::Emit("srv_rime", weasel::trace::UsBetween(_tRime0, _tRime1),
+                        static_cast<uint32_t>(keyEvent.keycode),
+                        static_cast<uint32_t>(keyEvent.mask),
+                        handled ? 1ULL : 0ULL);
   // vim_mode when keydown only
   if (!handled && !(keyEvent.mask & ibus::Modifier::RELEASE_MASK)) {
     bool isVimBackInCommandMode =
@@ -287,8 +300,17 @@ BOOL RimeWithWeaselHandler::ProcessKeyEvent(KeyEvent keyEvent,
       rime_api->set_option(session_id, "ascii_mode", True);
     }
   }
+  const long long _tResp0 = weasel::trace::QpcNow();
   _Respond(ipc_id, eat);
+  const long long _tResp1 = weasel::trace::QpcNow();
+  if (_trace)
+    weasel::trace::Emit("srv_resp", weasel::trace::UsBetween(_tResp0, _tResp1),
+                        0u, 0u, 0);
   _UpdateUI(ipc_id);
+  const long long _tUi1 = weasel::trace::QpcNow();
+  if (_trace)
+    weasel::trace::Emit("srv_ui", weasel::trace::UsBetween(_tResp1, _tUi1), 0u,
+                        0u, 0);
   m_active_session = ipc_id;
   return (BOOL)handled;
 }

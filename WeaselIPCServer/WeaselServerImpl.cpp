@@ -4,6 +4,7 @@
 #include <Windows.h>
 #include <resource.h>
 #include <WeaselUtility.h>
+#include <WeaselTrace.h>
 
 namespace weasel {
 class PipeServer : public PipeChannel<DWORD, PipeMessage> {
@@ -188,8 +189,17 @@ int ServerImpl::Run() {
   // auto listener = boost::bind(&PipeServer::Listen, channel.get(), handler);
   //
   auto listener = [this](PipeMessage msg, PipeServer::Respond resp) -> void {
+    const long long _t0 = weasel::trace::QpcNow();
     std::lock_guard guard(g_api_mutex);
+    const long long _t1 = weasel::trace::QpcNow();
     HandlePipeMessage(msg, resp);
+    const long long _t2 = weasel::trace::QpcNow();
+    if (weasel::trace::Enabled()) {
+      weasel::trace::Emit("srv_wait", weasel::trace::UsBetween(_t0, _t1),
+                          static_cast<uint32_t>(msg.Msg), 0u, 0);
+      weasel::trace::Emit("srv_req", weasel::trace::UsBetween(_t1, _t2),
+                          static_cast<uint32_t>(msg.Msg), 0u, 0);
+    }
   };
   pipeThread = std::make_unique<boost::thread>(
       [this, &listener]() { channel->Listen(listener); });
