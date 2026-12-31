@@ -53,5 +53,5 @@ powershell -NoProfile -STA -ExecutionPolicy Bypass -File scripts\pw_edit_probe.p
 - 安装测试：**27/27 通过**（静默安装 13.3s、卸载清理、覆盖重装 15.5s；目录/DLL/注册表/快捷方式/TSF/服务/用户数据保留均校验）。
 - 功能：安装后全新配置首次部署可正常出中文（`zhongguo `→`中国`）。
 - 密码框：Win32 `ES_PASSWORD` EDIT 与 Chromium 密码框均零 TSF 事件、零候选、零 userdb 写入（同一进程内普通 EDIT 对照正常）。
-- 已知环境限制：本机终端管控会移除新增的 Run 开机启动项（安装程序回读已写入，但外部实时值被清）；安装包未签名；GitHub fork 仍名为 `amber-o1/weasel`，本地分支 `m1-baseline` 已提交（`bd9aa14` + M1 目录提交），远端推送待完成（`git push` 需要一次 GitHub 登录）。
+- 已知环境限制：本机终端管控会移除新增的 Run 开机启动项（安装程序回读已写入，但外部实时值被清）；安装包未签名；GitHub fork 已改名为 `amber-o1/ime-windows`，本地分支 `m1-baseline` 已提交（`bd9aa14` + `ece38ff`），但连接器只读（403）且本机无法直连 github.com，远端推送待用 `E://IME//push_fork.cmd` 完成。
 - 公开分发前法务开放项见 `reports/M1-license-audit.md` 第 4 节（腾讯词向量授权等 D1–D6）。

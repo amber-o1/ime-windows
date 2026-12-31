@@ -1,7 +1,7 @@
 # M1 许可证与数据来源合规清单（ime-windows 0.18.0.0-m1）
 
 - 日期：2026-12-31
-- 对象：`ime-m1/dist/ime-windows-0.18.0.0-m1-setup.exe`（23,533,512 bytes，sha256 `d003572dfef3a8f0ec3815ba247030197c1404e64756a679edeea96c067642d6`）及其 payload（243 个文件，84.5MB，其中 rime-ice 预设 166 个文件 / 51.5MB）。
+- 对象：`ime-m1/dist/ime-windows-0.18.0.0-m1-setup.exe`（23,531,277 bytes，sha256 `d0cb8d633b339008d911d2d517d32807895b4b53c56d64d3cd3637807a65fb52`）及其 payload（243 个文件，84.5MB，其中 rime-ice 预设 166 个文件 / 51.5MB）。
 - 性质：工程侧合规盘点与风险提示，**不构成法律意见**；公开发行前需法务复核本清单第 4 节的开放项。
 
 ## 1. 随包组件与许可证

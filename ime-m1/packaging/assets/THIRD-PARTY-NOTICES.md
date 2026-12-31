@@ -53,4 +53,4 @@ librime 内部静态使用的第三方库（不单独分发二进制）：glog�
 - OpenCC 数据为 Apache-2.0：须保留 NOTICE/许可证与变更说明（本包未修改数据文件）。
 - 其余组件（BSD/MIT/BSL/Apache/curl/7-Zip）须在文档中保留版权与许可声明。
 
-源码获取：本项目 fork `https://github.com/amber-o1/weasel`（计划改名 `ime-windows`，旧地址会自动重定向），分支 `m1-baseline`；上游见上表链接。
+源码获取：本项目 fork `https://github.com/amber-o1/ime-windows`（原 `amber-o1/weasel`，旧地址自动重定向），分支 `m1-baseline`；上游见上表链接。
