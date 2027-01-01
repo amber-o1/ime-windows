@@ -64,10 +64,10 @@
 - 脚本：`scripts/{eval_m3.py,build_typo_aliases.py,run_workload.py,conc_controller.py,conc_worker.ps1,run_ps_sta.py,live_rule_probe_m3.ps1,run_live_probe_m3.py,soak_runner.py,crash_recovery.py,install_test_m3.ps1,verify_install_state_m3.py,run_install_test_admin.cmd}`
 - 打包：`packaging/{build_installer.py,install-m3.nsi,assets/*}` → `dist/ime-windows-0.18.0.0-m3-setup.exe`
 - 证据日志：`logs/`（trace、workload meta、conc、soak、crash、probes、install-test、verify-state、备份）
-- 归档：本地 git 分支 `m3`（基于 `m2-offline`，未推远端；推送需新 PAT）；`ime-m0/upstream.lock.json` 增 `m3` 段。
+- 归档：git 分支 `m3` + tag `v0.18.0.0-m3` 已推送至 `https://github.com/amber-o1/ime-windows`（SSH 密钥认证 amber-o1，无需 PAT）；`ime-m0/upstream.lock.json` 增 `m3` 段。
 
 ## 7. 下一步建议
 
 1. 若要继续提升：同音长句/句法需引入句级语料训练或接入 `.gram` 八股文模型（需合规语料与部署改造，工作量大）；单字/词级规则收益已接近上限。
-2. 可选：将 `m3` 分支推送 `amber-o1/ime-windows`（需 PAT）；后续里程碑安装测试可改为一次性高权限计划任务实现免人工提权（见自动化选项讨论）。
+2. 已推送 `m3` 分支与 `v0.18.0.0-m3` 标签到 `amber-o1/ime-windows`（SSH 认证，无 PAT）；后续里程碑安装测试可改为一次性高权限计划任务实现免人工提权（可选）。
 3. 可选：空闲时补跑 30 分钟 soak（`soak_runner.py 130 70 30`）与提升权限窗口复跑（UAC）。

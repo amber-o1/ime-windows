@@ -67,6 +67,10 @@ cd E:\WorkBuddyData\2026-12-31-10-48-41\ime-m3
 # 6) 管理员端到端安装测试（以管理员运行 E:\IME\run_m3_install_test.cmd）
 ```
 
+## 归档
+
+- 本地与远端分支 `m3`（含 m2/m1 提交历史），tag `v0.18.0.0-m3`；远端 `https://github.com/amber-o1/ime-windows`（通过本机已注册为 amber-o1 的 SSH 密钥推送，无需 PAT）。
+
 ## 约束与已知限制
 
 - 训练/评测/别名数据全部来自 rime-ice 词典与自拟用例，**未采集用户输入**；许可沿用 M1 审计（GPL-3.0）。

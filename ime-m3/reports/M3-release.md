@@ -67,6 +67,6 @@
 
 ## 5. 遗留与后续
 
-- 远端归档：本地分支 `m3` 待提交/推送（推送需用户提供新 PAT）；`m2-offline` 已推？否（M2 归档也未推）；本地分支链 `m1-baseline`（已推）→ `m2-offline` → `m3`。
+- 远端归档：分支 `m3` 与 tag `v0.18.0.0-m3` 已推送到 `https://github.com/amber-o1/ime-windows`（使用本机已注册为 amber-o1 的 SSH 密钥，无需 PAT）；`m2-offline` 未单独推分支，但其提交包含在 `m3` 历史中。
 - 已知限制：2-编辑错拼（`znogguo`）、低频词错拼（`mingtianjia`→明天见权重低未收录）、同音长句 top1（需语法模型）、`mixed2-12/15` 用例输入本身有误；`xiuan→喜欢`、`docker→DOCKER` 等已声明的探针取舍。
 - 安装测试已完成干净重跑（50/50）；`verify_install_state_m3.py` 保留为快速状态复核工具。
