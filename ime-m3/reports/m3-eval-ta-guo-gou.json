@@ -1,0 +1,313 @@
+{
+ "tag": "ta-guo-gou",
+ "orig": {
+  "baseline": {
+   "n": 29,
+   "pass": 23,
+   "recall10": 25,
+   "rank_found": 25,
+   "pass_rate": 0.7931,
+   "recall10_rate": 0.8621,
+   "covers_rate": 0.8621
+  },
+  "dev": {
+   "n": 67,
+   "pass": 55,
+   "recall10": 53,
+   "rank_found": 53,
+   "pass_rate": 0.8209,
+   "recall10_rate": 0.791,
+   "covers_rate": 0.791
+  },
+  "test": {
+   "n": 96,
+   "pass": 74,
+   "recall10": 70,
+   "rank_found": 70,
+   "pass_rate": 0.7708,
+   "recall10_rate": 0.7292,
+   "covers_rate": 0.7292
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 129,
+   "recall10": 123,
+   "rank_found": 123,
+   "pass_rate": 0.7914,
+   "recall10_rate": 0.7546,
+   "covers_rate": 0.7546
+  }
+ },
+ "m2": {
+  "baseline": {
+   "n": 29,
+   "pass": 25,
+   "recall10": 26,
+   "rank_found": 26,
+   "pass_rate": 0.8621,
+   "recall10_rate": 0.8966,
+   "covers_rate": 0.8966
+  },
+  "dev": {
+   "n": 67,
+   "pass": 58,
+   "recall10": 58,
+   "rank_found": 58,
+   "pass_rate": 0.8657,
+   "recall10_rate": 0.8657,
+   "covers_rate": 0.8657
+  },
+  "test": {
+   "n": 96,
+   "pass": 76,
+   "recall10": 76,
+   "rank_found": 76,
+   "pass_rate": 0.7917,
+   "recall10_rate": 0.7917,
+   "covers_rate": 0.7917
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 134,
+   "recall10": 134,
+   "rank_found": 134,
+   "pass_rate": 0.8221,
+   "recall10_rate": 0.8221,
+   "covers_rate": 0.8221
+  }
+ },
+ "m3": {
+  "baseline": {
+   "n": 29,
+   "pass": 27,
+   "recall10": 26,
+   "rank_found": 26,
+   "pass_rate": 0.931,
+   "recall10_rate": 0.8966,
+   "covers_rate": 0.8966
+  },
+  "dev": {
+   "n": 67,
+   "pass": 58,
+   "recall10": 58,
+   "rank_found": 58,
+   "pass_rate": 0.8657,
+   "recall10_rate": 0.8657,
+   "covers_rate": 0.8657
+  },
+  "test": {
+   "n": 96,
+   "pass": 79,
+   "recall10": 79,
+   "rank_found": 79,
+   "pass_rate": 0.8229,
+   "recall10_rate": 0.8229,
+   "covers_rate": 0.8229
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 137,
+   "recall10": 137,
+   "rank_found": 137,
+   "pass_rate": 0.8405,
+   "recall10_rate": 0.8405,
+   "covers_rate": 0.8405
+  }
+ },
+ "fixed_vs_m2": [
+  "abbr-01",
+  "abbr-02",
+  "abbr2-02",
+  "abbr2-09",
+  "typo2-04"
+ ],
+ "regressed_vs_m2": [],
+ "fixed_vs_orig": [
+  "abbr-01",
+  "abbr-02",
+  "abbr2-02",
+  "abbr2-09",
+  "abbr2-17",
+  "mixed2-14",
+  "typo-01",
+  "typo-02",
+  "typo2-04",
+  "typo2-05",
+  "typo2-09",
+  "typo2-14"
+ ],
+ "fixed_detail": {
+  "abbr-01": {
+   "input": "nh",
+   "expected": "你好",
+   "top1": "你好",
+   "rank": 1,
+   "category": "abbreviation",
+   "split": "baseline"
+  },
+  "abbr-02": {
+   "input": "zg",
+   "expected": "中国",
+   "top1": "中国",
+   "rank": 1,
+   "category": "abbreviation",
+   "split": "baseline"
+  },
+  "abbr2-02": {
+   "input": "sh",
+   "expected": "上海",
+   "top1": "上海",
+   "rank": 1,
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-09": {
+   "input": "yx",
+   "expected": "邮箱",
+   "top1": "邮箱",
+   "rank": 1,
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "typo2-04": {
+   "input": "zhonggou",
+   "expected": "中国",
+   "top1": "中国",
+   "rank": 1,
+   "category": "pinyin_typo",
+   "split": "test"
+  }
+ },
+ "regressed_detail": {},
+ "probe_top1_changed": [
+  {
+   "id": "p_gou",
+   "input": "gou",
+   "base_top": [
+    "够",
+    "狗",
+    "构",
+    "勾",
+    "购"
+   ],
+   "cur_top": [
+    "过",
+    "国",
+    "果",
+    "够",
+    "狗"
+   ]
+  },
+  {
+   "id": "p_sh_input",
+   "input": "sh",
+   "base_top": [
+    "是",
+    "说",
+    "上",
+    "时",
+    "神"
+   ],
+   "cur_top": [
+    "上海",
+    "是",
+    "说",
+    "上",
+    "时"
+   ]
+  },
+  {
+   "id": "p_yx_input",
+   "input": "yx",
+   "base_top": [
+    "一些",
+    "影响",
+    "游戏",
+    "一下",
+    "有些"
+   ],
+   "cur_top": [
+    "邮箱",
+    "一些",
+    "影响",
+    "游戏",
+    "一下"
+   ]
+  },
+  {
+   "id": "p_nh_input",
+   "input": "nh",
+   "base_top": [
+    "女孩",
+    "你会",
+    "你回",
+    "男孩",
+    "您好"
+   ],
+   "cur_top": [
+    "你好",
+    "女孩",
+    "你会",
+    "你回",
+    "男孩"
+   ]
+  },
+  {
+   "id": "p_zg_input",
+   "input": "zg",
+   "base_top": [
+    "这个",
+    "整个",
+    "最高",
+    "职工",
+    "资格"
+   ],
+   "cur_top": [
+    "中国",
+    "这个",
+    "整个",
+    "最高",
+    "职工"
+   ]
+  },
+  {
+   "id": "p_fail_zhonggou",
+   "input": "zhonggou",
+   "base_top": [
+    "中冓",
+    "中",
+    "种",
+    "重",
+    "终"
+   ],
+   "cur_top": [
+    "中国",
+    "种过",
+    "中过",
+    "中果",
+    "中冓"
+   ]
+  }
+ ],
+ "probe_top5_only_changed": [
+  {
+   "id": "p_nihap",
+   "input": "nihap",
+   "base_top5": [
+    "你好",
+    "你会安排",
+    "你好啊平",
+    "你哈皮",
+    "你好啊朋友"
+   ],
+   "cur_top5": [
+    "你好",
+    "你会安排",
+    "你哈皮",
+    "你好啊平",
+    "你好啊朋友"
+   ]
+  }
+ ],
+ "probe_total": 100
+}

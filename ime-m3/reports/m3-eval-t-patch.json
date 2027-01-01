@@ -1,0 +1,557 @@
+{
+ "tag": "t-patch",
+ "orig": {
+  "baseline": {
+   "n": 29,
+   "pass": 23,
+   "recall10": 25,
+   "rank_found": 25,
+   "pass_rate": 0.7931,
+   "recall10_rate": 0.8621,
+   "covers_rate": 0.8621
+  },
+  "dev": {
+   "n": 67,
+   "pass": 55,
+   "recall10": 53,
+   "rank_found": 53,
+   "pass_rate": 0.8209,
+   "recall10_rate": 0.791,
+   "covers_rate": 0.791
+  },
+  "test": {
+   "n": 96,
+   "pass": 74,
+   "recall10": 70,
+   "rank_found": 70,
+   "pass_rate": 0.7708,
+   "recall10_rate": 0.7292,
+   "covers_rate": 0.7292
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 129,
+   "recall10": 123,
+   "rank_found": 123,
+   "pass_rate": 0.7914,
+   "recall10_rate": 0.7546,
+   "covers_rate": 0.7546
+  }
+ },
+ "m2": {
+  "baseline": {
+   "n": 29,
+   "pass": 25,
+   "recall10": 26,
+   "rank_found": 26,
+   "pass_rate": 0.8621,
+   "recall10_rate": 0.8966,
+   "covers_rate": 0.8966
+  },
+  "dev": {
+   "n": 67,
+   "pass": 58,
+   "recall10": 58,
+   "rank_found": 58,
+   "pass_rate": 0.8657,
+   "recall10_rate": 0.8657,
+   "covers_rate": 0.8657
+  },
+  "test": {
+   "n": 96,
+   "pass": 76,
+   "recall10": 76,
+   "rank_found": 76,
+   "pass_rate": 0.7917,
+   "recall10_rate": 0.7917,
+   "covers_rate": 0.7917
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 134,
+   "recall10": 134,
+   "rank_found": 134,
+   "pass_rate": 0.8221,
+   "recall10_rate": 0.8221,
+   "covers_rate": 0.8221
+  }
+ },
+ "m3": {
+  "baseline": {
+   "n": 29,
+   "pass": 25,
+   "recall10": 24,
+   "rank_found": 24,
+   "pass_rate": 0.8621,
+   "recall10_rate": 0.8276,
+   "covers_rate": 0.8276
+  },
+  "dev": {
+   "n": 67,
+   "pass": 48,
+   "recall10": 48,
+   "rank_found": 48,
+   "pass_rate": 0.7164,
+   "recall10_rate": 0.7164,
+   "covers_rate": 0.7164
+  },
+  "test": {
+   "n": 96,
+   "pass": 69,
+   "recall10": 68,
+   "rank_found": 68,
+   "pass_rate": 0.7188,
+   "recall10_rate": 0.7083,
+   "covers_rate": 0.7083
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 117,
+   "recall10": 116,
+   "rank_found": 116,
+   "pass_rate": 0.7178,
+   "recall10_rate": 0.7117,
+   "covers_rate": 0.7117
+  }
+ },
+ "fixed_vs_m2": [
+  "abbr-01",
+  "abbr-02",
+  "abbr2-02",
+  "abbr2-09"
+ ],
+ "regressed_vs_m2": [
+  "abbr-03",
+  "abbr2-01",
+  "abbr2-03",
+  "abbr2-04",
+  "abbr2-05",
+  "abbr2-06",
+  "abbr2-07",
+  "abbr2-08",
+  "abbr2-10",
+  "abbr2-11",
+  "abbr2-12",
+  "abbr2-13",
+  "abbr2-14",
+  "abbr2-15",
+  "abbr2-16",
+  "abbr2-17",
+  "typo-03",
+  "typo2-03",
+  "typo2-06",
+  "typo2-07",
+  "typo2-11"
+ ],
+ "fixed_vs_orig": [
+  "abbr-01",
+  "abbr-02",
+  "abbr2-02",
+  "abbr2-09",
+  "mixed2-14",
+  "typo-01",
+  "typo-02",
+  "typo2-05",
+  "typo2-09",
+  "typo2-14"
+ ],
+ "fixed_detail": {
+  "abbr-01": {
+   "input": "nh",
+   "expected": "你好",
+   "top1": "你好",
+   "rank": 1,
+   "category": "abbreviation",
+   "split": "baseline"
+  },
+  "abbr-02": {
+   "input": "zg",
+   "expected": "中国",
+   "top1": "中国",
+   "rank": 1,
+   "category": "abbreviation",
+   "split": "baseline"
+  },
+  "abbr2-02": {
+   "input": "sh",
+   "expected": "上海",
+   "top1": "上海",
+   "rank": 1,
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-09": {
+   "input": "yx",
+   "expected": "邮箱",
+   "top1": "邮箱",
+   "rank": 1,
+   "category": "abbreviation",
+   "split": "test"
+  }
+ },
+ "regressed_detail": {
+  "abbr-03": {
+   "input": "wm",
+   "expected": "我们",
+   "top1": "wma",
+   "category": "abbreviation",
+   "split": "baseline"
+  },
+  "abbr2-01": {
+   "input": "bj",
+   "expected": "北京",
+   "top1": "B级",
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-03": {
+   "input": "gz",
+   "expected": "广州",
+   "top1": "Gzip",
+   "category": "abbreviation",
+   "split": "dev"
+  },
+  "abbr2-04": {
+   "input": "sz",
+   "expected": "深圳",
+   "top1": "sz",
+   "category": "abbreviation",
+   "split": "dev"
+  },
+  "abbr2-05": {
+   "input": "xz",
+   "expected": "现在",
+   "top1": "X战警",
+   "category": "abbreviation",
+   "split": "dev"
+  },
+  "abbr2-06": {
+   "input": "jt",
+   "expected": "今天",
+   "top1": "JTAG",
+   "category": "abbreviation",
+   "split": "dev"
+  },
+  "abbr2-07": {
+   "input": "mt",
+   "expected": "明天",
+   "top1": "M-Team",
+   "category": "abbreviation",
+   "split": "dev"
+  },
+  "abbr2-08": {
+   "input": "wj",
+   "expected": "文件",
+   "top1": "wj",
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-10": {
+   "input": "dn",
+   "expected": "电脑",
+   "top1": "DNSPod",
+   "category": "abbreviation",
+   "split": "dev"
+  },
+  "abbr2-11": {
+   "input": "shj",
+   "expected": "手机",
+   "top1": "shj",
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-12": {
+   "input": "gs",
+   "expected": "公司",
+   "top1": "g11n",
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-13": {
+   "input": "gj",
+   "expected": "国家",
+   "top1": "gj",
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-14": {
+   "input": "rm",
+   "expected": "人民",
+   "top1": "rm",
+   "category": "abbreviation",
+   "split": "dev"
+  },
+  "abbr2-15": {
+   "input": "zf",
+   "expected": "政府",
+   "top1": "zf",
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-16": {
+   "input": "dx",
+   "expected": "大学",
+   "top1": "D型",
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-17": {
+   "input": "xx",
+   "expected": "学习",
+   "top1": "xx",
+   "category": "abbreviation",
+   "split": "dev"
+  },
+  "typo-03": {
+   "input": "shrufa",
+   "expected": "输入法",
+   "top1": "shrufa",
+   "category": "pinyin_typo",
+   "split": "baseline"
+  },
+  "typo2-03": {
+   "input": "zhngguo",
+   "expected": "中国",
+   "top1": "zhngguo",
+   "category": "pinyin_typo",
+   "split": "dev"
+  },
+  "typo2-06": {
+   "input": "nihoa",
+   "expected": "你好",
+   "top1": "你",
+   "category": "pinyin_typo",
+   "split": "test"
+  },
+  "typo2-07": {
+   "input": "shurfa",
+   "expected": "输入法",
+   "top1": "书",
+   "category": "pinyin_typo",
+   "split": "dev"
+  },
+  "typo2-11": {
+   "input": "shanghia",
+   "expected": "上海",
+   "top1": "上",
+   "category": "pinyin_typo",
+   "split": "test"
+  }
+ },
+ "probe_top1_changed": [
+  {
+   "id": "p_sh_input",
+   "input": "sh",
+   "base_top": [
+    "是",
+    "说",
+    "上",
+    "时",
+    "神"
+   ],
+   "cur_top": [
+    "上海",
+    "是",
+    "说",
+    "上",
+    "时"
+   ]
+  },
+  {
+   "id": "p_yx_input",
+   "input": "yx",
+   "base_top": [
+    "一些",
+    "影响",
+    "游戏",
+    "一下",
+    "有些"
+   ],
+   "cur_top": [
+    "邮箱"
+   ]
+  },
+  {
+   "id": "p_nh_input",
+   "input": "nh",
+   "base_top": [
+    "女孩",
+    "你会",
+    "你回",
+    "男孩",
+    "您好"
+   ],
+   "cur_top": [
+    "你好"
+   ]
+  },
+  {
+   "id": "p_zg_input",
+   "input": "zg",
+   "base_top": [
+    "这个",
+    "整个",
+    "最高",
+    "职工",
+    "资格"
+   ],
+   "cur_top": [
+    "中国"
+   ]
+  },
+  {
+   "id": "p_fail_znogguo",
+   "input": "znogguo",
+   "base_top": [
+    "总过",
+    "纵谷",
+    "总",
+    "宗",
+    "纵"
+   ],
+   "cur_top": []
+  },
+  {
+   "id": "p_fail_shenzhn",
+   "input": "shenzhn",
+   "base_top": [
+    "甚至能",
+    "深着呢",
+    "神之怒",
+    "神着呢",
+    "沈肇年"
+   ],
+   "cur_top": [
+    "神",
+    "深",
+    "身",
+    "甚",
+    "什"
+   ]
+  },
+  {
+   "id": "p_fail_docker_sent",
+   "input": "wozaidockerlitianjiapeizhi",
+   "base_top": [
+    "我在东出口而立添加配置",
+    "我在动词客人里添加配置",
+    "我在动此刻人力添加配置",
+    "我再顶",
+    "我最爱的"
+   ],
+   "cur_top": [
+    "我在",
+    "我再",
+    "握在",
+    "卧在",
+    "窝在"
+   ]
+  },
+  {
+   "id": "p_fail_k8s_sent",
+   "input": "kubernetesjiqunbushu",
+   "base_top": [
+    "苦巴尔瑙尔特殊集群部署",
+    "哭吧二女儿特殊集群部署",
+    "哭吧",
+    "酷吧",
+    "酷毙"
+   ],
+   "cur_top": [
+    "苦",
+    "哭",
+    "酷",
+    "库",
+    "裤"
+   ]
+  }
+ ],
+ "probe_top5_only_changed": [
+  {
+   "id": "p_nihap",
+   "input": "nihap",
+   "base_top5": [
+    "你好",
+    "你会安排",
+    "你好啊平",
+    "你哈皮",
+    "你好啊朋友"
+   ],
+   "cur_top5": [
+    "你好",
+    "你哈皮",
+    "你",
+    "尼",
+    "泥"
+   ]
+  },
+  {
+   "id": "p_docker",
+   "input": "docker",
+   "base_top5": [
+    "docker",
+    "Docker Hub",
+    "Dockerfile",
+    "动词客人",
+    "动抽空儿"
+   ],
+   "cur_top5": [
+    "docker",
+    "Docker Hub",
+    "Dockerfile"
+   ]
+  },
+  {
+   "id": "p_kubernetes",
+   "input": "kubernetes",
+   "base_top5": [
+    "Kubernetes",
+    "苦巴尔瑙尔特殊",
+    "哭吧二女儿特殊",
+    "哭吧",
+    "酷吧"
+   ],
+   "cur_top5": [
+    "Kubernetes",
+    "苦",
+    "哭",
+    "酷",
+    "库"
+   ]
+  },
+  {
+   "id": "p_python",
+   "input": "python",
+   "base_top5": [
+    "python",
+    "pythonic",
+    "朋友通红",
+    "跑一趟红",
+    "平樱桃红"
+   ],
+   "cur_top5": [
+    "python",
+    "pythonic"
+   ]
+  },
+  {
+   "id": "p_excel",
+   "input": "excel",
+   "base_top5": [
+    "excel",
+    "excellent",
+    "excellence",
+    "恶心策略",
+    "嗯新策略"
+   ],
+   "cur_top5": [
+    "excel",
+    "excellent",
+    "excellence",
+    "饿",
+    "呃"
+   ]
+  }
+ ],
+ "probe_total": 100
+}

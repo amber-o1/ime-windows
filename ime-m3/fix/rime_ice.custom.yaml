@@ -1,0 +1,6 @@
+# ime-windows M3 rule/generation fixes for rime_ice (base = M2 patch).
+patch:
+  # M2: emoji candidates off by default
+  "switches/@3/reset": 0
+  # M2: multiple whole-sentence hypotheses
+  "translator/max_sentences": 3

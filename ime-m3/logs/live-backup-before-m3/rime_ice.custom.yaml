@@ -1,0 +1,9 @@
+# ime-windows M2 rule/generation fixes for rime_ice.
+# Deploy: copy to <Rime user dir>/rime_ice.custom.yaml and redeploy (WeaselDeployer /deploy).
+patch:
+  # 1) Emoji candidates off by default (schema switches[3] emoji had reset: 1).
+  #    The switch is kept so users can still enable it.
+  "switches/@3/reset": 0
+  # 2) Multiple whole-sentence hypotheses (default 1; requires librime >= 1.17.0).
+  #    3 improves long-sentence candidate recall without flooding the page.
+  "translator/max_sentences": 3

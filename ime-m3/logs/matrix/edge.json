@@ -1,0 +1,22 @@
+{
+    "mode":  "browser",
+    "field":  "textarea",
+    "input":  "zhonggu ",
+    "is_admin":  false,
+    "exe":  "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+    "started_ok":  true,
+    "window_found":  true,
+    "window_title":  "IME_MATRIX_PAGE - 用户配置 1 - Microsoft​ Edge",
+    "activate_hr":  3,
+    "keys_sent":  7,
+    "send_fails":  0,
+    "cand_seen":  true,
+    "cand_rect":  "33,128,420,177",
+    "readback":  "中国",
+    "readback_raw":  "",
+    "cand_samples":  [
+                         "1,33,128,420,177"
+                     ],
+    "error":  null,
+    "notes":  "weasel_active_after_try=3; "
+}

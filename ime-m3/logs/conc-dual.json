@@ -1,0 +1,307 @@
+{
+ "mode": "dual",
+ "started": "2027-01-01T10:37:57",
+ "errors": [],
+ "worker_a": {
+  "pid": 34376,
+  "hwnd": 12585460,
+  "act_hr": 0,
+  "ts": "2027-01-01T10:37:58.3932721+08:00"
+ },
+ "worker_b": {
+  "pid": 11344,
+  "hwnd": 6884002,
+  "act_hr": 0,
+  "ts": "2027-01-01T10:37:58.2394380+08:00"
+ },
+ "hwnd_a": 12585460,
+ "hwnd_b": 6884002,
+ "rounds": 20,
+ "burst": "nihao shurufa ",
+ "inject_seconds": 3.759,
+ "keys_sent": 1120,
+ "focus_fail": 0,
+ "events": [
+  {
+   "r": 0,
+   "t": 0.008,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 0,
+   "t": 0.03,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 1,
+   "t": 0.149,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 1,
+   "t": 0.17,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 2,
+   "t": 0.318,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 2,
+   "t": 0.399,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 3,
+   "t": 0.511,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 3,
+   "t": 0.579,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 4,
+   "t": 0.665,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 4,
+   "t": 0.735,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 5,
+   "t": 0.804,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 5,
+   "t": 0.856,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 6,
+   "t": 0.932,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 6,
+   "t": 0.996,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 7,
+   "t": 1.088,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 7,
+   "t": 1.175,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 8,
+   "t": 1.335,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 8,
+   "t": 1.498,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 9,
+   "t": 1.558,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 9,
+   "t": 1.64,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 10,
+   "t": 1.734,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 10,
+   "t": 1.84,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 11,
+   "t": 1.964,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 11,
+   "t": 2.129,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 12,
+   "t": 2.234,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 12,
+   "t": 2.35,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 13,
+   "t": 2.496,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 13,
+   "t": 2.526,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 14,
+   "t": 2.658,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 14,
+   "t": 2.758,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 15,
+   "t": 2.909,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 15,
+   "t": 2.938,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 16,
+   "t": 3.053,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 16,
+   "t": 3.165,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 17,
+   "t": 3.224,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 17,
+   "t": 3.304,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 18,
+   "t": 3.394,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 18,
+   "t": 3.514,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 19,
+   "t": 3.605,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 19,
+   "t": 3.728,
+   "win": "B",
+   "focus": true,
+   "sent": 28
+  }
+ ],
+ "finished": "2027-01-01T10:38:08"
+}

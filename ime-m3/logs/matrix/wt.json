@@ -1,0 +1,22 @@
+{
+    "mode":  "terminal",
+    "field":  "textarea",
+    "input":  "zhonggu ",
+    "is_admin":  false,
+    "exe":  "",
+    "started_ok":  true,
+    "window_found":  true,
+    "window_title":  "IME_TERM_22168",
+    "activate_hr":  3,
+    "keys_sent":  7,
+    "send_fails":  0,
+    "cand_seen":  false,
+    "cand_rect":  "",
+    "readback":  "\u001a\u001a中国",
+    "readback_raw":  "",
+    "cand_samples":  [
+
+                     ],
+    "error":  null,
+    "notes":  "weasel_active_after_try=3; "
+}

@@ -1,0 +1,845 @@
+{
+ "tag": "v5-final",
+ "orig": {
+  "baseline": {
+   "n": 29,
+   "pass": 23,
+   "recall10": 25,
+   "rank_found": 25,
+   "pass_rate": 0.7931,
+   "recall10_rate": 0.8621,
+   "covers_rate": 0.8621
+  },
+  "dev": {
+   "n": 67,
+   "pass": 55,
+   "recall10": 53,
+   "rank_found": 53,
+   "pass_rate": 0.8209,
+   "recall10_rate": 0.791,
+   "covers_rate": 0.791
+  },
+  "test": {
+   "n": 96,
+   "pass": 74,
+   "recall10": 70,
+   "rank_found": 70,
+   "pass_rate": 0.7708,
+   "recall10_rate": 0.7292,
+   "covers_rate": 0.7292
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 129,
+   "recall10": 123,
+   "rank_found": 123,
+   "pass_rate": 0.7914,
+   "recall10_rate": 0.7546,
+   "covers_rate": 0.7546
+  }
+ },
+ "m2": {
+  "baseline": {
+   "n": 29,
+   "pass": 25,
+   "recall10": 26,
+   "rank_found": 26,
+   "pass_rate": 0.8621,
+   "recall10_rate": 0.8966,
+   "covers_rate": 0.8966
+  },
+  "dev": {
+   "n": 67,
+   "pass": 58,
+   "recall10": 58,
+   "rank_found": 58,
+   "pass_rate": 0.8657,
+   "recall10_rate": 0.8657,
+   "covers_rate": 0.8657
+  },
+  "test": {
+   "n": 96,
+   "pass": 76,
+   "recall10": 76,
+   "rank_found": 76,
+   "pass_rate": 0.7917,
+   "recall10_rate": 0.7917,
+   "covers_rate": 0.7917
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 134,
+   "recall10": 134,
+   "rank_found": 134,
+   "pass_rate": 0.8221,
+   "recall10_rate": 0.8221,
+   "covers_rate": 0.8221
+  }
+ },
+ "m3": {
+  "baseline": {
+   "n": 29,
+   "pass": 28,
+   "recall10": 27,
+   "rank_found": 27,
+   "pass_rate": 0.9655,
+   "recall10_rate": 0.931,
+   "covers_rate": 0.931
+  },
+  "dev": {
+   "n": 67,
+   "pass": 58,
+   "recall10": 58,
+   "rank_found": 58,
+   "pass_rate": 0.8657,
+   "recall10_rate": 0.8657,
+   "covers_rate": 0.8657
+  },
+  "test": {
+   "n": 96,
+   "pass": 82,
+   "recall10": 81,
+   "rank_found": 81,
+   "pass_rate": 0.8542,
+   "recall10_rate": 0.8438,
+   "covers_rate": 0.8438
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 140,
+   "recall10": 139,
+   "rank_found": 139,
+   "pass_rate": 0.8589,
+   "recall10_rate": 0.8528,
+   "covers_rate": 0.8528
+  }
+ },
+ "fixed_vs_m2": [
+  "abbr-01",
+  "abbr-02",
+  "abbr2-02",
+  "abbr2-09",
+  "mixed-02",
+  "mixed2-03",
+  "typo2-04",
+  "typo2-12",
+  "typo2-13"
+ ],
+ "regressed_vs_m2": [],
+ "fixed_vs_orig": [
+  "abbr-01",
+  "abbr-02",
+  "abbr2-02",
+  "abbr2-09",
+  "abbr2-17",
+  "mixed-02",
+  "mixed2-03",
+  "mixed2-14",
+  "typo-01",
+  "typo-02",
+  "typo2-04",
+  "typo2-05",
+  "typo2-09",
+  "typo2-12",
+  "typo2-13",
+  "typo2-14"
+ ],
+ "fixed_detail": {
+  "abbr-01": {
+   "input": "nh",
+   "expected": "你好",
+   "top1": "你好",
+   "rank": 1,
+   "category": "abbreviation",
+   "split": "baseline"
+  },
+  "abbr-02": {
+   "input": "zg",
+   "expected": "中国",
+   "top1": "中国",
+   "rank": 1,
+   "category": "abbreviation",
+   "split": "baseline"
+  },
+  "abbr2-02": {
+   "input": "sh",
+   "expected": "上海",
+   "top1": "上海",
+   "rank": 1,
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-09": {
+   "input": "yx",
+   "expected": "邮箱",
+   "top1": "邮箱",
+   "rank": 1,
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "mixed-02": {
+   "input": "kubernetesjiqunbushu",
+   "expected": "Kubernetes集群部署",
+   "top1": "Kubernetes集群部署",
+   "rank": 1,
+   "category": "mixed",
+   "split": "baseline"
+  },
+  "mixed2-03": {
+   "input": "wozaidockerlitianjiapeizhi",
+   "expected": "我在DOCKER里添加配置",
+   "top1": "我在DOCKER里添加配置",
+   "rank": 1,
+   "category": "mixed",
+   "split": "test"
+  },
+  "typo2-04": {
+   "input": "zhonggou",
+   "expected": "中国",
+   "top1": "中国",
+   "rank": 1,
+   "category": "pinyin_typo",
+   "split": "test"
+  },
+  "typo2-12": {
+   "input": "guangzou",
+   "expected": "广州",
+   "top1": "广州",
+   "rank": 1,
+   "category": "pinyin_typo",
+   "split": "test"
+  },
+  "typo2-13": {
+   "input": "shenzhn",
+   "expected": "深圳",
+   "top1": "深圳",
+   "rank": 1,
+   "category": "pinyin_typo",
+   "split": "test"
+  }
+ },
+ "regressed_detail": {},
+ "probe_top1_changed": [
+  {
+   "id": "p_docker",
+   "input": "docker",
+   "base_top": [
+    "docker",
+    "Docker Hub",
+    "Dockerfile",
+    "动词客人",
+    "动抽空儿"
+   ],
+   "cur_top": [
+    "DOCKER",
+    "docker",
+    "Docker Hub",
+    "Dockerfile"
+   ]
+  },
+  {
+   "id": "p_sh_input",
+   "input": "sh",
+   "base_top": [
+    "是",
+    "说",
+    "上",
+    "时",
+    "神"
+   ],
+   "cur_top": [
+    "上海",
+    "是",
+    "说",
+    "上",
+    "时"
+   ]
+  },
+  {
+   "id": "p_yx_input",
+   "input": "yx",
+   "base_top": [
+    "一些",
+    "影响",
+    "游戏",
+    "一下",
+    "有些"
+   ],
+   "cur_top": [
+    "邮箱",
+    "一些",
+    "影响",
+    "游戏",
+    "一下"
+   ]
+  },
+  {
+   "id": "p_nh_input",
+   "input": "nh",
+   "base_top": [
+    "女孩",
+    "你会",
+    "你回",
+    "男孩",
+    "您好"
+   ],
+   "cur_top": [
+    "你好",
+    "女孩",
+    "你会",
+    "你回",
+    "男孩"
+   ]
+  },
+  {
+   "id": "p_zg_input",
+   "input": "zg",
+   "base_top": [
+    "这个",
+    "整个",
+    "最高",
+    "职工",
+    "资格"
+   ],
+   "cur_top": [
+    "中国",
+    "这个",
+    "整个",
+    "最高",
+    "职工"
+   ]
+  },
+  {
+   "id": "p_fail_zhonggou",
+   "input": "zhonggou",
+   "base_top": [
+    "中冓",
+    "中",
+    "种",
+    "重",
+    "终"
+   ],
+   "cur_top": [
+    "中国",
+    "中冓",
+    "中",
+    "种",
+    "重"
+   ]
+  },
+  {
+   "id": "p_fail_guangzou",
+   "input": "guangzou",
+   "base_top": [
+    "光走",
+    "光",
+    "广",
+    "逛",
+    "咣"
+   ],
+   "cur_top": [
+    "广州",
+    "光走",
+    "光",
+    "广",
+    "逛"
+   ]
+  },
+  {
+   "id": "p_fail_shenzhn",
+   "input": "shenzhn",
+   "base_top": [
+    "甚至能",
+    "深着呢",
+    "神之怒",
+    "神着呢",
+    "沈肇年"
+   ],
+   "cur_top": [
+    "深圳",
+    "甚至能",
+    "深着呢",
+    "神之怒",
+    "神着呢"
+   ]
+  },
+  {
+   "id": "p_fail_docker_sent",
+   "input": "wozaidockerlitianjiapeizhi",
+   "base_top": [
+    "我在东出口而立添加配置",
+    "我在动词客人里添加配置",
+    "我在动此刻人力添加配置",
+    "我再顶",
+    "我最爱的"
+   ],
+   "cur_top": [
+    "我在DOCKER里添加配置",
+    "我在",
+    "我再",
+    "握在",
+    "卧在"
+   ]
+  },
+  {
+   "id": "p_fail_k8s_sent",
+   "input": "kubernetesjiqunbushu",
+   "base_top": [
+    "苦巴尔瑙尔特殊集群部署",
+    "哭吧二女儿特殊集群部署",
+    "哭吧",
+    "酷吧",
+    "酷毙"
+   ],
+   "cur_top": [
+    "Kubernetes集群部署",
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "p_word_xiuan",
+   "input": "xiuan",
+   "base_top": [
+    "修按",
+    "修",
+    "秀",
+    "休",
+    "宿"
+   ],
+   "cur_top": [
+    "喜欢",
+    "修按",
+    "修",
+    "秀",
+    "休"
+   ]
+  },
+  {
+   "id": "p_tok_api",
+   "input": "api",
+   "base_top": [
+    "APIs",
+    "A片",
+    "A屏",
+    "啊皮",
+    "啊"
+   ],
+   "cur_top": [
+    "API",
+    "APIs",
+    "A片",
+    "A屏",
+    "啊"
+   ]
+  },
+  {
+   "id": "p_tok_sdk",
+   "input": "sdk",
+   "base_top": [
+    "速度快",
+    "斯达康",
+    "上党课",
+    "三大块",
+    "圣诞卡"
+   ],
+   "cur_top": [
+    "SDK",
+    "SD卡"
+   ]
+  },
+  {
+   "id": "p_tok_http",
+   "input": "http",
+   "base_top": [
+    "合同谈判",
+    "HTTP",
+    "Hypertext Transfer Protocol",
+    "HTTPS",
+    "Hypertext Transfer Protocol Secure"
+   ],
+   "cur_top": [
+    "HTTP",
+    "Hypertext Transfer Protocol",
+    "HTTPS",
+    "Hypertext Transfer Protocol Secure"
+   ]
+  },
+  {
+   "id": "p_tok_json",
+   "input": "json",
+   "base_top": [
+    "接送",
+    "寄送",
+    "惊悚",
+    "接送你",
+    "就是哦"
+   ],
+   "cur_top": [
+    "JSON"
+   ]
+  },
+  {
+   "id": "p_tok_yaml",
+   "input": "yaml",
+   "base_top": [
+    "轧马路",
+    "衙门里",
+    "亚米拉",
+    "幽暗密林",
+    "亚莫拉"
+   ],
+   "cur_top": [
+    "YAML",
+    "YAML Ain't Markup Language"
+   ]
+  },
+  {
+   "id": "p_tok_sql",
+   "input": "sql",
+   "base_top": [
+    "失去了",
+    "说起来",
+    "生气了",
+    "上去了",
+    "宋庆龄"
+   ],
+   "cur_top": [
+    "SQL",
+    "SQLite",
+    "SQL Server",
+    "Microsoft SQL Server",
+    "SQLAlchemy"
+   ]
+  },
+  {
+   "id": "p_tok_url",
+   "input": "url",
+   "base_top": [
+    "URLs"
+   ],
+   "cur_top": [
+    "URL",
+    "URLs"
+   ]
+  },
+  {
+   "id": "p_tok_dns",
+   "input": "dns",
+   "base_top": [
+    "对你说",
+    "到那时",
+    "丹尼斯",
+    "多年生",
+    "大牛市"
+   ],
+   "cur_top": [
+    "DNS",
+    "DNSPod",
+    "Dnsmasq",
+    "DNS over QUIC",
+    "DNS over HTTPS"
+   ]
+  },
+  {
+   "id": "p_tok_tcp",
+   "input": "tcp",
+   "base_top": [
+    "陶瓷片",
+    "陶瓷品",
+    "铜产品",
+    "土产品",
+    "搪瓷盆"
+   ],
+   "cur_top": [
+    "TCP",
+    "TCP/IP"
+   ]
+  },
+  {
+   "id": "p_tok_udp",
+   "input": "udp",
+   "base_top": [],
+   "cur_top": [
+    "UDP"
+   ]
+  },
+  {
+   "id": "p_tok_ssh",
+   "input": "ssh",
+   "base_top": [
+    "事实",
+    "实施",
+    "上述",
+    "身上",
+    "设施"
+   ],
+   "cur_top": [
+    "SSH",
+    "ssh",
+    "SSH File Transfer Protocol"
+   ]
+  },
+  {
+   "id": "p_tok_gpu",
+   "input": "gpu",
+   "base_top": [
+    "古朴",
+    "光谱",
+    "公仆",
+    "广谱",
+    "歌谱"
+   ],
+   "cur_top": [
+    "GPU",
+    "G谱号"
+   ]
+  },
+  {
+   "id": "p_tok_cpu",
+   "input": "cpu",
+   "base_top": [
+    "菜谱",
+    "淳朴",
+    "纯朴",
+    "床铺",
+    "出圃"
+   ],
+   "cur_top": [
+    "CPU",
+    "C谱号"
+   ]
+  },
+  {
+   "id": "p_tok_pdf",
+   "input": "pdf",
+   "base_top": [
+    "配电房",
+    "破地方",
+    "泡打粉",
+    "拍打法",
+    "裴多菲"
+   ],
+   "cur_top": [
+    "PDF",
+    "PDFs",
+    "PDF Expert"
+   ]
+  },
+  {
+   "id": "p_tok_ip",
+   "input": "ip",
+   "base_top": [
+    "iPad",
+    "IPFS",
+    "InterPlanetary File System",
+    "IPLC",
+    "International Private Leased Circuit"
+   ],
+   "cur_top": [
+    "IP",
+    "iPad",
+    "IPFS",
+    "InterPlanetary File System",
+    "IPLC"
+   ]
+  },
+  {
+   "id": "p_tok_app",
+   "input": "app",
+   "base_top": [
+    "挨批评",
+    "阿佩普",
+    "按品牌",
+    "安瓿瓶",
+    "app"
+   ],
+   "cur_top": [
+    "APP",
+    "app",
+    "apps",
+    "appal",
+    "apple"
+   ]
+  },
+  {
+   "id": "p_tok_vim",
+   "input": "vim",
+   "base_top": [
+    "VimL",
+    "VimR",
+    "Vimium",
+    "Vimscript"
+   ],
+   "cur_top": [
+    "Vim",
+    "VimL",
+    "VimR",
+    "Vimium",
+    "Vimscript"
+   ]
+  },
+  {
+   "id": "p_tok_bash",
+   "input": "bash",
+   "base_top": [
+    "把手",
+    "八十",
+    "巴蜀",
+    "把社会",
+    "不按时"
+   ],
+   "cur_top": [
+    "Bash",
+    "bash",
+    "88VIP"
+   ]
+  }
+ ],
+ "probe_top5_only_changed": [
+  {
+   "id": "p_nihap",
+   "input": "nihap",
+   "base_top5": [
+    "你好",
+    "你会安排",
+    "你好啊平",
+    "你哈皮",
+    "你好啊朋友"
+   ],
+   "cur_top5": [
+    "你好",
+    "你会安排",
+    "你哈皮",
+    "你好啊平",
+    "你好啊朋友"
+   ]
+  },
+  {
+   "id": "p_kubernetes",
+   "input": "kubernetes",
+   "base_top5": [
+    "Kubernetes",
+    "苦巴尔瑙尔特殊",
+    "哭吧二女儿特殊",
+    "哭吧",
+    "酷吧"
+   ],
+   "cur_top5": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "p_vscode",
+   "input": "vscode",
+   "base_top5": [
+    "VS Code",
+    "Visual Studio Code"
+   ],
+   "cur_top5": [
+    "VS Code",
+    "Visual Studio Code",
+    "Vim顺从地",
+    "Vim是从的",
+    "Vim"
+   ]
+  },
+  {
+   "id": "p_tok_https",
+   "input": "https",
+   "base_top5": [
+    "HTTPS",
+    "Hypertext Transfer Protocol Secure",
+    "合同图片数",
+    "合同谈判是",
+    "活脱脱拍摄"
+   ],
+   "cur_top5": [
+    "HTTPS",
+    "Hypertext Transfer Protocol Secure"
+   ]
+  },
+  {
+   "id": "p_tok_nginx",
+   "input": "nginx",
+   "base_top5": [
+    "Nginx",
+    "能够",
+    "那个",
+    "哪个",
+    "能给"
+   ],
+   "cur_top5": [
+    "Nginx",
+    "能够IP那些",
+    "能够",
+    "那个",
+    "哪个"
+   ]
+  },
+  {
+   "id": "p_tok_ubuntu",
+   "input": "ubuntu",
+   "base_top5": [
+    "Ubuntu"
+   ],
+   "cur_top5": [
+    "Ubuntu",
+    "UDP不能吐",
+    "UDP",
+    "URL"
+   ]
+  },
+  {
+   "id": "p_tok_markdown",
+   "input": "markdown",
+   "base_top5": [
+    "markdown",
+    "骂人空洞为您",
+    "吗人口动物脑",
+    "骂人看动物脑",
+    "骂人"
+   ],
+   "cur_top5": [
+    "markdown",
+    "骂人空洞为您",
+    "吗人口动物脑",
+    "骂人蝌蚪文你",
+    "骂人"
+   ]
+  },
+  {
+   "id": "p_tok_dockerfile",
+   "input": "dockerfile",
+   "base_top5": [
+    "Dockerfile",
+    "动冲口而发",
+    "东出口而非",
+    "动词卡尔夫",
+    "东出口"
+   ],
+   "cur_top5": [
+    "Dockerfile",
+    "动冲口而发IP了",
+    "DOCKER放IP了",
+    "东出口而非IP了",
+    "DOCKER"
+   ]
+  },
+  {
+   "id": "p_tok_vscode",
+   "input": "vscode",
+   "base_top5": [
+    "VS Code",
+    "Visual Studio Code"
+   ],
+   "cur_top5": [
+    "VS Code",
+    "Visual Studio Code",
+    "Vim顺从地",
+    "Vim是从的",
+    "Vim"
+   ]
+  }
+ ],
+ "probe_total": 132
+}

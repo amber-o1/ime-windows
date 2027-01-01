@@ -1,0 +1,64 @@
+{
+ "expected_cp_bytes": 996516,
+ "preset": {
+  "bytes": 996512,
+  "m2_marker": 1,
+  "m3_marker": 1,
+  "alias_counts": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "user": {
+  "bytes": 996516,
+  "has_bom": false,
+  "m2_marker": 1,
+  "m3_marker": 1,
+  "alias_counts": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "yaml_sha_ok": true,
+  "dict_has_en_mixed": true,
+  "enmixed_sha_ok": true
+ },
+ "after_uninstall_from_test_json": {
+  "yaml_exists": true,
+  "yaml_sha256": "AF91789610DE28E67BC12FB13A44FB1CD91C5A77C582D1C91400E784BBF5D83A",
+  "yaml_has_reset0": true,
+  "yaml_has_max_sentences": true,
+  "cp_exists": true,
+  "cp_bytes": 996516,
+  "cp_sha256": "6615E34C14E7768AB11E85D60D649BEBCF0FD4232BBAA3481A8B8245D40C6437",
+  "cp_has_bom": false,
+  "cp_marker_count": 1,
+  "cp_alias_counts": [
+   1,
+   1,
+   2,
+   1,
+   1
+  ],
+  "cp_m3_marker_count": 2,
+  "dict_exists": true,
+  "dict_sha256": "B997003DF56EC79E950C82192BDEC02FFB99223A2270958C1DDE6450E469D73A",
+  "dict_has_en_mixed": true,
+  "enmixed_exists": true,
+  "enmixed_sha256": "7589D5DA919D506EBB84F5DFB1AAF53587FB946ACB5C66A3E7D4840CEDCE1412"
+ },
+ "checks": {
+  "preset_m2_phrase_has_aliases": true,
+  "preset_m3_phrase_has_markers": true,
+  "user_phrase_appended_clean": true,
+  "reinstall_idempotent": true,
+  "uninstall_keeps_m3_fix": true
+ },
+ "all_passed": true,
+ "explanation": "Original 5 failures were substring-count false alarms: '你好\\tniho' matches inside '你好\\tnihoa' and 'zzuhi' inside '党组织\\tdangzzuhi'. Exact whole-line matching gives count 1 for every marker/alias; install-test-m3.ps1 has been patched with Get-LineCount for future runs."
+}

@@ -1,0 +1,22 @@
+{
+    "mode":  "browser",
+    "field":  "textarea",
+    "input":  "zhonggu ",
+    "is_admin":  false,
+    "exe":  "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "started_ok":  true,
+    "window_found":  true,
+    "window_title":  "IME_MATRIX_PAGE - Google Chrome",
+    "activate_hr":  3,
+    "keys_sent":  7,
+    "send_fails":  0,
+    "cand_seen":  true,
+    "cand_rect":  "29,135,416,184",
+    "readback":  "中国",
+    "readback_raw":  "",
+    "cand_samples":  [
+                         "1,29,135,416,184"
+                     ],
+    "error":  null,
+    "notes":  "weasel_active_after_try=3; "
+}

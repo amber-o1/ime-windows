@@ -1,0 +1,18 @@
+{
+ "ts": "2027-01-01 11:17:09",
+ "pid_before": [
+  19328
+ ],
+ "pids_after_kill": [],
+ "kill_verified": true,
+ "probe_exit": 0,
+ "probe_stdout_tail": "exit 0\r\npassed 26 / 26 panel_seen True error None\r\nPASS m2-zhonggu zhonggu -> 中国 expect 中国\r\nPASS m2-beijin beijin -> 北京 expect 北京\r\nPASS m2-niho niho -> 你好 expect 你好\r\nPASS m2-nihap nihap -> 你好 expect 你好\r\nPASS m2-long jintiantianqihenha -> 今天天气很好 expect 今天天气很好\r\nPASS m3-zhonggou zhonggou -> 中国 expect 中国\r\nPASS m3-guangzou guangzou -> 广州 expect 广州\r\nPASS m3-shenzhn shenzhn -> 深圳 expect 深圳\r\nPASS m3-sh sh -> 上海 expect 上海\r\nPASS m3-yx yx -> 邮箱 expect 邮箱\r\nPASS m3-nh nh -> 你好 expect 你好\r\nPASS m3-zg zg -> 中国 expect 中国\r\nPASS m3-docker-sent wozaidockerlitianjiapeizhi -> 我在DOCKER里添加配置 expect 我在DOCKER里添加配置\r\nPASS m3-k8s-sent kubernetesjiqunbushu -> Kubernetes集群部署 expect Kubernetes集群部署\r\nPASS m3-tok-sql sql -> SQL expect SQL\r\nPASS m3-tok-gpu gpu -> GPU expect GPU\r\nPASS m3-tok-sdk sdk -> SDK expect SDK\r\nPASS m3-tok-bash bash -> Bash expect Bash\r\nPASS m3-tok-docker docker -> DOCKER expect DOCKER\r\nPASS ctl-ha ha -> 哈 expect 哈\r\nPASS ctl-gu gu -> 古 expect 古\r\nPASS ctl-ho ho -> 后 expect 后\r\nPASS ctl-pinggu pinggu -> 评估 expect 评估\r\nPASS ctl-hao hao -> 好 expect 好\r\nPASS ctl-pingguo pingguo -> 苹果 expect 苹果\r\nPASS ctl-nihao nihao -> 你好 expect 你好\r\n",
+ "elapsed_s": 36.7,
+ "probe_passed": 26,
+ "probe_total": 26,
+ "probe_ts": "2027-01-01 11:17:48",
+ "pids_after_probe": [
+  13356
+ ],
+ "auto_restart": true
+}

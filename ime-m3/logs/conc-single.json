@@ -1,0 +1,162 @@
+{
+ "mode": "single",
+ "started": "2027-01-01T10:37:40",
+ "errors": [],
+ "worker_a": {
+  "pid": 15892,
+  "hwnd": 8980036,
+  "act_hr": 0,
+  "ts": "2027-01-01T10:37:41.9812353+08:00"
+ },
+ "worker_b": null,
+ "hwnd_a": 8980036,
+ "hwnd_b": 0,
+ "rounds": 20,
+ "burst": "nihao shurufa ",
+ "inject_seconds": 1.53,
+ "keys_sent": 560,
+ "focus_fail": 0,
+ "events": [
+  {
+   "r": 0,
+   "t": 0.008,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 1,
+   "t": 0.094,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 2,
+   "t": 0.155,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 3,
+   "t": 0.204,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 4,
+   "t": 0.274,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 5,
+   "t": 0.333,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 6,
+   "t": 0.4,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 7,
+   "t": 0.465,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 8,
+   "t": 0.532,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 9,
+   "t": 0.607,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 10,
+   "t": 0.711,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 11,
+   "t": 0.789,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 12,
+   "t": 0.889,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 13,
+   "t": 0.971,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 14,
+   "t": 1.071,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 15,
+   "t": 1.151,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 16,
+   "t": 1.242,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 17,
+   "t": 1.324,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 18,
+   "t": 1.415,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  },
+  {
+   "r": 19,
+   "t": 1.499,
+   "win": "A",
+   "focus": true,
+   "sent": 28
+  }
+ ],
+ "finished": "2027-01-01T10:37:49"
+}
