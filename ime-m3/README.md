@@ -11,7 +11,7 @@
   - 20 个小写英文技术词进入主词典（`en_mixed` 导入）：句内可切分（wozaidocker…→我在DOCKER里添加配置）+ 独立输入修正（sql→SQL、http→HTTP、udp→UDP 等）
 - **M3-1b 实机**：已应用到 `%APPDATA%\Rime`，实机探针 26/26；应用后 compose p95 14.51 ms / commit 6.82 ms（+1.8 ms，仍优于 M0）。
 - **M3-2 稳定性**：5,678 键 / 7.5 分钟 soak 无崩溃无泄漏；强杀 WeaselServer 后自动拉起、探针 26/26。
-- **M3-3 发行版**：`dist/ime-windows-0.18.0.0-m3-setup.exe`（23,925,308 B，sha256 `73c66ac3c2b934ff4859a3b3abc650e06340f17c65263acc198c9e1fc1d1c2c4`）；管理员安装测试功能通过（26/26 探针；45/50 原始 + 5 项脚本计数 bug 精确复算通过）。
+- **M3-3 发行版**：`dist/ime-windows-0.18.0.0-m3-setup.exe`（23,925,308 B，sha256 `73c66ac3c2b934ff4859a3b3abc650e06340f17c65263acc198c9e1fc1d1c2c4`）；管理员安装测试 **50/50 通过**（含实机探针 26/26；首轮 5 项为脚本子串计数 bug，修正后重跑干净通过）。
 
 ## 目录
 

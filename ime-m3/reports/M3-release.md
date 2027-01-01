@@ -35,22 +35,23 @@
 | 阶段 | 结果 |
 |---|---|
 | 0 预检 | 备份到 `logs/m3-install-test-backup/`；模拟 M2 旧用户：`custom_phrase.txt`=1,800 B、`rime_ice.dict.yaml`=原始 1,407 B（无 en_mixed）、无 `en_mixed.dict.yaml`（`yaml_exists=True`） |
-| A 静默安装（升级） | exit 0，10.6 s；`product_version=0.18.0.0-m3`、`m2_custom_yaml=skipped_existing`、`m2_custom_phrase=present`、**`m3_dict=installed`、`m3_en_mixed=installed`、`m3_custom_phrase=appended`**、`deploy_exit=0`；用户短语 **996,516 B**（原 1,800 + 994,716）、无 BOM；dict 含 `en_mixed`、`en_mixed.dict.yaml` sha 与源一致 |
+| A 静默安装（升级） | exit 0，**8.7 s**；`product_version=0.18.0.0-m3`、`m2_custom_yaml=skipped_existing`、`m2_custom_phrase=present`、**`m3_dict=installed`、`m3_en_mixed=installed`、`m3_custom_phrase=appended`**、`deploy_exit=0`；用户短语 **996,516 B**（原 1,800 + 994,716）、无 BOM；dict 含 `en_mixed`、`en_mixed.dict.yaml` sha 与源一致 |
 | B 静默卸载 | exit 0；安装目录/系统 DLL/注册表/快捷方式清除；保留 `%APPDATA%\Rime`（压缩包、dict、en_mixed、短语均在） |
-| C 重装 | exit 0，10.4 s；**`m3_dict=present`、`m3_en_mixed=present`、`m3_custom_phrase=present`**（幂等，短语仍 996,516 B） |
+| C 重装 | exit 0，**10.5 s**；**`m3_dict=present`、`m3_en_mixed=present`、`m3_custom_phrase=present`**（幂等，短语仍 996,516 B） |
 | D 实机探针 | **26/26**（5 条 M2 回归、4 条缩写、3 条错拼别名、2 条句内小写英文、5 条技术词、7 条中文对照） |
 
-- 测试结果：**45/50 项检查通过；5 项失败均为测试脚本自身的子串计数 bug**（功能数据全部正确），已修正并复算：
+- 最终重跑结果：**50/50 项检查全部通过，exit=0**（`logs/install-test-m3.json`，start 11:31:42 → finish 11:32:43；`install-test-m3-exit.log` = 0）。
+- 首轮 45/50 的 5 项失败均为测试脚本子串计数 bug（功能数据全部正确），已在重跑前修正并记录：
 
-| 失败项 | 原因 | 修正后 |
+| 首轮失败项 | 原因 | 修正 |
 |---|---|---|
-| `preset_m2_phrase_has_aliases` | `Get-Count '你好\tniho'` 把别名行 `你好\tnihoa` 也计为命中（2 次） | 精确整行匹配 = 1 → 通过 |
-| `preset_m3_phrase_has_markers` | `Get-Count 'zzuhi'` 命中 `党组织\tdangzzuhi`（2 次） | 精确整行 `组织\tzzuhi` = 1 → 通过 |
-| `user_phrase_appended_clean` | 同上两处子串误计（`alias_counts=[1,1,2,1,1]`、`m3_marker=2`） | 精确匹配：字节 996,516、无 BOM、5 别名各 1 次、两标记各 1 次 → 通过 |
-| `reinstall_idempotent` | 同上 | 通过（重装后内容不变、dict/en_mixed hash 一致） |
-| `uninstall_keeps_m3_fix` | 同上（卸载后状态取自同文件） | 通过 |
+| `preset_m2_phrase_has_aliases` | `Get-Count '你好\tniho'` 把别名行 `你好\tnihoa` 也计为命中（2 次） | 精确整行匹配（`Get-LineCount`）= 1 |
+| `preset_m3_phrase_has_markers` | `Get-Count 'zzuhi'` 命中 `党组织\tdangzzuhi`（2 次） | 精确整行 `组织\tzzuhi` = 1 |
+| `user_phrase_appended_clean` | 同上两处子串误计（`alias_counts=[1,1,2,1,1]`、`m3_marker=2`） | 精确匹配：字节 996,516、无 BOM、5 别名各 1 次、两标记各 1 次 |
+| `reinstall_idempotent` | 同上 | 精确匹配通过 |
+| `uninstall_keeps_m3_fix` | 同上 | 精确匹配通过 |
 
-- 修正：`install_test_m3.ps1` 新增 `Get-LineCount`（正则整行匹配，CRLF 容错），替换所有标记/别名计数；并去掉状态 JSON 中重复内嵌的整份短语表（原 JSON 2.2 MB）。复算证据：`logs/verify-state-m3.json`（5/5 `true`，`all_passed=true`）。**未重跑完整测试**；如需一份原生 50/50 的 JSON 记录，可再以管理员运行一次同一 cmd（约 1 分钟）。
+- 脚本改动：`install_test_m3.ps1` 新增 `Get-LineCount`（正则整行匹配，CRLF 容错）替换所有标记/别名计数；状态 JSON 不再内嵌整份 preset 文本（2.2 MB→约 37 KB）。`logs/verify-state-m3.json` 为首轮后对真实文件的复算记录（5/5 true），重跑后 50/50 为其最终确认。
 - 预设短语与用户短语文件字节差 4 B（996,512 vs 996,516）：仅原文件头部 4 个空行在打包去重时被压缩，别名内容与顺序一致（`diff` 仅 4 处空行差异）。
 
 ## 3. 测试结束后实机状态
@@ -68,4 +69,4 @@
 
 - 远端归档：本地分支 `m3` 待提交/推送（推送需用户提供新 PAT）；`m2-offline` 已推？否（M2 归档也未推）；本地分支链 `m1-baseline`（已推）→ `m2-offline` → `m3`。
 - 已知限制：2-编辑错拼（`znogguo`）、低频词错拼（`mingtianjia`→明天见权重低未收录）、同音长句 top1（需语法模型）、`mixed2-12/15` 用例输入本身有误；`xiuan→喜欢`、`docker→DOCKER` 等已声明的探针取舍。
-- 安装测试脚本已修但未重跑；如需要可随时再跑一次得到 50/50 原始记录。
+- 安装测试已完成干净重跑（50/50）；`verify_install_state_m3.py` 保留为快速状态复核工具。
