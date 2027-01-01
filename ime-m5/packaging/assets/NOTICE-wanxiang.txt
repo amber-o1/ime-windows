@@ -1,0 +1,54 @@
+ime-windows M5 optional grammar model: wanxiang-lts-zh-hans.gram
+=================================================================
+
+WHAT THIS IS
+  An octagram (.gram) language model for Rime that improves whole-sentence
+  pinyin input (homophone word choice in long sentences). It is an OPTIONAL
+  add-on to the ime-windows M5 base installer; the base installer works
+  without it (offline accuracy 144/163 vs 156/163 with the model on our
+  internal evaluation set).
+
+SOURCE
+  https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram
+  (project: amzxyz/rime-wanxiang-data "万象"; LTS release)
+
+  File   : wanxiang-lts-zh-hans.gram
+  Size   : 383,997,996 bytes
+  SHA256 : f524299e34277883f36068ec2cd036bac91d16656c39f66279c91408aa0a742b
+
+LICENSE / ATTRIBUTION (CC-BY-4.0, per the model author's repository LICENSE)
+  "wanxiang" grammar model data by amzxyz (https://github.com/amzxyz),
+  licensed under Creative Commons Attribution 4.0 International.
+  The author declares the model was built from a mixed corpus of roughly
+  32-48 GB (encyclopedia entries, news, literature, Q&A, lyrics, etc.).
+  Third-party corpus rights are NOT exhaustively documented upstream;
+  redistribution/commercial use of the model still requires legal review.
+
+WHAT THE INSTALLER CHANGES
+  1. Copies wanxiang-lts-zh-hans.gram into %APPDATA%\Rime\.
+  2. If %APPDATA%\Rime\rime_ice.custom.yaml is managed by ime-windows
+     (contains the "# ime-windows" header) and has no grammar keys yet,
+     it backs the file up to rime_ice.custom.yaml.pre-grammar and replaces
+     it with the ime-windows M4 grammar configuration:
+       grammar/language: wanxiang-lts-zh-hans
+       grammar/collocation_max_length: 6
+       grammar/collocation_min_length: 2
+       grammar/collocation_penalty: -18
+       grammar/non_collocation_penalty: -6
+       grammar/weak_collocation_penalty: -100
+       grammar/rear_penalty: -18
+       translator/max_homophones: 8
+       translator/contextual_suggestions: false
+     (parameters validated on our eval set; do NOT apply the same parameters
+      to other .gram models)
+  3. If the yaml is user-managed (no "# ime-windows" header), the installer
+     does NOT touch it; it logs config=unmanaged_skipped. Add the keys above
+     manually under your existing "patch:" block.
+  4. Runs "WeaselDeployer.exe /deploy" from the installed ime-windows dir.
+
+UNINSTALL
+  Apps & Settings -> "ime-windows Grammar Model (wanxiang LTS)", or run
+  %APPDATA%\Rime\uninstall-grammar.exe. It restores the pre-grammar yaml
+  (if a backup exists), deletes the .gram file and re-deploys.
+
+  Logs: %APPDATA%\Rime\grammar-install-log.txt

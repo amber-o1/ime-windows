@@ -1,0 +1,15 @@
+{
+  "product_version": "0.18.0.0-m5",
+  "installer": "ime-windows-0.18.0.0-m5-grammar-wanxiang-setup.exe",
+  "installer_bytes": 312682186,
+  "installer_sha256": "398ee2ab887240c3709d9fff4418d3f93056e6c97f98c04ff243688e3033bac4",
+  "model": {
+    "name": "wanxiang-lts-zh-hans.gram",
+    "bytes": 383997996,
+    "sha256": "f524299e34277883f36068ec2cd036bac91d16656c39f66279c91408aa0a742b",
+    "source": "https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram",
+    "license": "CC-BY-4.0 (attribution; corpus = author-declared 32-48 GB mixed web corpora; redistribution pending legal review)"
+  },
+  "config": "rime_ice.custom.yaml (M4 grammar keys: recipe penalties + collocation_penalty -18 + max_homophones 8)",
+  "built_at": "2027-01-01T17:59:13+0800"
+}

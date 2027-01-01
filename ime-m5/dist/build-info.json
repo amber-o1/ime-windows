@@ -1,0 +1,22 @@
+{
+  "product_version": "0.18.0.0-m5",
+  "weasel_version": "0.18.0",
+  "build": "0",
+  "built_at": "2027-01-01T17:52:56+0800",
+  "installer": "ime-windows-0.18.0.0-m5-setup.exe",
+  "installer_bytes": 23922956,
+  "installer_sha256": "6a757596459224651001c3b4451f7ecbec0268b95a27aa9de8f356e34a9e149e",
+  "stage_files": 252,
+  "stage_bytes": 86533775,
+  "makensis": "E:\\WorkBuddyData\\2026-12-31-10-48-41\\ime-m0\\deps\\nsis\\nsis-3.10\\Bin\\makensis.exe",
+  "base_config": "M3 (no grammar); grammar model ships as separate optional component",
+  "m4_fix": {
+    "source": "ime-m4/fix/custom_phrase_m4_add.txt (branch m4)",
+    "aliases": [
+      "明天见/mingtianjia",
+      "中国/znogguo"
+    ],
+    "marker": "znogguo (substring-unique in combined phrase table)",
+    "phrase_lines": 58903
+  }
+}
