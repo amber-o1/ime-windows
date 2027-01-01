@@ -1,0 +1,208 @@
+﻿{
+    "probe":  "live_rule_fix",
+    "pid":  64308,
+    "ts":  "2027-01-01 17:03:47",
+    "activate_hr":  0,
+    "panel_seen":  true,
+    "send_fails":  0,
+    "passed":  28,
+    "total":  28,
+    "results":  [
+                    {
+                        "id":  "m2-zhonggu",
+                        "keys":  "zhonggu",
+                        "expect":  "中国",
+                        "got":  "中国",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m2-beijin",
+                        "keys":  "beijin",
+                        "expect":  "北京",
+                        "got":  "北京",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m2-niho",
+                        "keys":  "niho",
+                        "expect":  "你好",
+                        "got":  "你好",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m2-nihap",
+                        "keys":  "nihap",
+                        "expect":  "你好",
+                        "got":  "你好",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m2-long",
+                        "keys":  "jintiantianqihenha",
+                        "expect":  "今天天气很好",
+                        "got":  "今天天气很好",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-zhonggou",
+                        "keys":  "zhonggou",
+                        "expect":  "中国",
+                        "got":  "中国",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-guangzou",
+                        "keys":  "guangzou",
+                        "expect":  "广州",
+                        "got":  "广州",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-shenzhn",
+                        "keys":  "shenzhn",
+                        "expect":  "深圳",
+                        "got":  "深圳",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-sh",
+                        "keys":  "sh",
+                        "expect":  "上海",
+                        "got":  "上海",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-yx",
+                        "keys":  "yx",
+                        "expect":  "邮箱",
+                        "got":  "邮箱",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-nh",
+                        "keys":  "nh",
+                        "expect":  "你好",
+                        "got":  "你好",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-zg",
+                        "keys":  "zg",
+                        "expect":  "中国",
+                        "got":  "中国",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-docker-sent",
+                        "keys":  "wozaidockerlitianjiapeizhi",
+                        "expect":  "我在DOCKER里添加配置",
+                        "got":  "我在DOCKER里添加配置",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-k8s-sent",
+                        "keys":  "kubernetesjiqunbushu",
+                        "expect":  "Kubernetes集群部署",
+                        "got":  "Kubernetes集群部署",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-tok-sql",
+                        "keys":  "sql",
+                        "expect":  "SQL",
+                        "got":  "SQL",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-tok-gpu",
+                        "keys":  "gpu",
+                        "expect":  "GPU",
+                        "got":  "GPU",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-tok-sdk",
+                        "keys":  "sdk",
+                        "expect":  "SDK",
+                        "got":  "SDK",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-tok-bash",
+                        "keys":  "bash",
+                        "expect":  "Bash",
+                        "got":  "Bash",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m3-tok-docker",
+                        "keys":  "docker",
+                        "expect":  "DOCKER",
+                        "got":  "DOCKER",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-ha",
+                        "keys":  "ha",
+                        "expect":  "哈",
+                        "got":  "哈",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-gu",
+                        "keys":  "gu",
+                        "expect":  "古",
+                        "got":  "古",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-ho",
+                        "keys":  "ho",
+                        "expect":  "后",
+                        "got":  "后",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-pinggu",
+                        "keys":  "pinggu",
+                        "expect":  "评估",
+                        "got":  "评估",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-hao",
+                        "keys":  "hao",
+                        "expect":  "好",
+                        "got":  "好",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-pingguo",
+                        "keys":  "pingguo",
+                        "expect":  "苹果",
+                        "got":  "苹果",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-nihao",
+                        "keys":  "nihao",
+                        "expect":  "你好",
+                        "got":  "你好",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m4-znogguo",
+                        "keys":  "znogguo",
+                        "expect":  "中国",
+                        "got":  "中国",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "m4-mingtianjia",
+                        "keys":  "mingtianjia",
+                        "expect":  "明天见",
+                        "got":  "明天见",
+                        "ok":  true
+                    }
+                ]
+}

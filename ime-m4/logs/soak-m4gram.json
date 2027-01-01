@@ -1,0 +1,241 @@
+{
+ "rounds": 20,
+ "interval_ms": 70,
+ "expected_keys": 3340,
+ "workload_exit": 0,
+ "workload_meta": {
+  "keys": 3340,
+  "rounds": 20,
+  "interval_ms": 70,
+  "activate_hr": 0,
+  "probe_tries": 0,
+  "error": null,
+  "started": "2027-01-01T17:06:56.8494493+08:00",
+  "finished": "2027-01-01T17:11:17.9531645+08:00",
+  "final_text": ""
+ },
+ "server_pid": 64952,
+ "server_alive_at_end": true,
+ "samples": [
+  {
+   "ws_mb": 30.0,
+   "private_mb": 58.5,
+   "peak_ws_mb": 30.0,
+   "handles": 276,
+   "cpu_s": 0.16,
+   "page_faults": 8144,
+   "t": 0.0,
+   "tag": "baseline",
+   "userdb_bytes": 86036
+  },
+  {
+   "ws_mb": 76.2,
+   "private_mb": 71.2,
+   "peak_ws_mb": 76.2,
+   "handles": 387,
+   "cpu_s": 0.89,
+   "page_faults": 20913,
+   "t": 15.0,
+   "tag": "run",
+   "userdb_bytes": 8168
+  },
+  {
+   "ws_mb": 76.3,
+   "private_mb": 71.2,
+   "peak_ws_mb": 76.3,
+   "handles": 388,
+   "cpu_s": 1.16,
+   "page_faults": 20960,
+   "t": 30.0,
+   "tag": "run",
+   "userdb_bytes": 9270
+  },
+  {
+   "ws_mb": 76.3,
+   "private_mb": 71.2,
+   "peak_ws_mb": 76.3,
+   "handles": 388,
+   "cpu_s": 1.53,
+   "page_faults": 20961,
+   "t": 45.0,
+   "tag": "run",
+   "userdb_bytes": 10397
+  },
+  {
+   "ws_mb": 76.3,
+   "private_mb": 71.3,
+   "peak_ws_mb": 76.3,
+   "handles": 387,
+   "cpu_s": 1.95,
+   "page_faults": 20972,
+   "t": 60.0,
+   "tag": "run",
+   "userdb_bytes": 11442
+  },
+  {
+   "ws_mb": 76.4,
+   "private_mb": 71.3,
+   "peak_ws_mb": 76.4,
+   "handles": 387,
+   "cpu_s": 2.34,
+   "page_faults": 20981,
+   "t": 75.0,
+   "tag": "run",
+   "userdb_bytes": 12508
+  },
+  {
+   "ws_mb": 76.4,
+   "private_mb": 71.4,
+   "peak_ws_mb": 76.4,
+   "handles": 387,
+   "cpu_s": 2.7,
+   "page_faults": 20999,
+   "t": 90.0,
+   "tag": "run",
+   "userdb_bytes": 13548
+  },
+  {
+   "ws_mb": 76.4,
+   "private_mb": 71.4,
+   "peak_ws_mb": 76.4,
+   "handles": 387,
+   "cpu_s": 3.03,
+   "page_faults": 20999,
+   "t": 105.0,
+   "tag": "run",
+   "userdb_bytes": 14627
+  },
+  {
+   "ws_mb": 76.5,
+   "private_mb": 71.5,
+   "peak_ws_mb": 76.5,
+   "handles": 387,
+   "cpu_s": 3.42,
+   "page_faults": 21008,
+   "t": 120.0,
+   "tag": "run",
+   "userdb_bytes": 15774
+  },
+  {
+   "ws_mb": 76.4,
+   "private_mb": 71.4,
+   "peak_ws_mb": 76.5,
+   "handles": 383,
+   "cpu_s": 3.72,
+   "page_faults": 21009,
+   "t": 135.0,
+   "tag": "run",
+   "userdb_bytes": 16953
+  },
+  {
+   "ws_mb": 76.4,
+   "private_mb": 71.4,
+   "peak_ws_mb": 76.5,
+   "handles": 383,
+   "cpu_s": 4.12,
+   "page_faults": 21009,
+   "t": 150.0,
+   "tag": "run",
+   "userdb_bytes": 18003
+  },
+  {
+   "ws_mb": 76.4,
+   "private_mb": 71.4,
+   "peak_ws_mb": 76.5,
+   "handles": 383,
+   "cpu_s": 4.38,
+   "page_faults": 21009,
+   "t": 165.0,
+   "tag": "run",
+   "userdb_bytes": 19047
+  },
+  {
+   "ws_mb": 76.4,
+   "private_mb": 71.4,
+   "peak_ws_mb": 76.5,
+   "handles": 383,
+   "cpu_s": 4.78,
+   "page_faults": 21009,
+   "t": 180.0,
+   "tag": "run",
+   "userdb_bytes": 20203
+  },
+  {
+   "ws_mb": 76.4,
+   "private_mb": 71.4,
+   "peak_ws_mb": 76.5,
+   "handles": 383,
+   "cpu_s": 5.22,
+   "page_faults": 21019,
+   "t": 195.0,
+   "tag": "run",
+   "userdb_bytes": 21281
+  },
+  {
+   "ws_mb": 76.8,
+   "private_mb": 71.7,
+   "peak_ws_mb": 76.8,
+   "handles": 383,
+   "cpu_s": 5.56,
+   "page_faults": 21111,
+   "t": 210.0,
+   "tag": "run",
+   "userdb_bytes": 22232
+  },
+  {
+   "ws_mb": 76.8,
+   "private_mb": 71.7,
+   "peak_ws_mb": 76.8,
+   "handles": 383,
+   "cpu_s": 5.89,
+   "page_faults": 21117,
+   "t": 225.0,
+   "tag": "run",
+   "userdb_bytes": 23450
+  },
+  {
+   "ws_mb": 76.8,
+   "private_mb": 71.7,
+   "peak_ws_mb": 76.8,
+   "handles": 383,
+   "cpu_s": 6.23,
+   "page_faults": 21117,
+   "t": 240.0,
+   "tag": "run",
+   "userdb_bytes": 24556
+  },
+  {
+   "ws_mb": 76.8,
+   "private_mb": 71.7,
+   "peak_ws_mb": 76.8,
+   "handles": 383,
+   "cpu_s": 6.53,
+   "page_faults": 21117,
+   "t": 255.0,
+   "tag": "run",
+   "userdb_bytes": 25700
+  },
+  {
+   "ws_mb": 59.5,
+   "private_mb": 63.1,
+   "peak_ws_mb": 76.8,
+   "handles": 360,
+   "cpu_s": 6.69,
+   "page_faults": 21121,
+   "t": 270.1,
+   "tag": "run",
+   "userdb_bytes": 26158
+  },
+  {
+   "ws_mb": 59.5,
+   "private_mb": 63.1,
+   "peak_ws_mb": 76.8,
+   "handles": 360,
+   "cpu_s": 6.69,
+   "page_faults": 21121,
+   "t": 272.1,
+   "tag": "final",
+   "userdb_bytes": 26158
+  }
+ ]
+}

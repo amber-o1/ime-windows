@@ -1,0 +1,595 @@
+{
+ "tag": "gram-moqi",
+ "exp": "E:\\WorkBuddyData\\2026-12-31-10-48-41\\ime-m4\\exp\\rime-m4gram",
+ "elapsed_cases_s": 7.72,
+ "elapsed_probes_s": 1.31,
+ "summary": {
+  "baseline": {
+   "n": 29,
+   "pass": 28,
+   "recall10": 27,
+   "rank_found": 27,
+   "pass_rate": 0.9655,
+   "recall10_rate": 0.931,
+   "covers_rate": 0.931
+  },
+  "dev": {
+   "n": 67,
+   "pass": 47,
+   "recall10": 52,
+   "rank_found": 52,
+   "pass_rate": 0.7015,
+   "recall10_rate": 0.7761,
+   "covers_rate": 0.7761
+  },
+  "test": {
+   "n": 96,
+   "pass": 75,
+   "recall10": 80,
+   "rank_found": 80,
+   "pass_rate": 0.7812,
+   "recall10_rate": 0.8333,
+   "covers_rate": 0.8333
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 122,
+   "recall10": 132,
+   "rank_found": 132,
+   "pass_rate": 0.7485,
+   "recall10_rate": 0.8098,
+   "covers_rate": 0.8098
+  }
+ },
+ "ref_summary": {
+  "baseline": {
+   "n": 29,
+   "pass": 28,
+   "recall10": 27,
+   "rank_found": 27,
+   "pass_rate": 0.9655,
+   "recall10_rate": 0.931,
+   "covers_rate": 0.931
+  },
+  "dev": {
+   "n": 67,
+   "pass": 58,
+   "recall10": 58,
+   "rank_found": 58,
+   "pass_rate": 0.8657,
+   "recall10_rate": 0.8657,
+   "covers_rate": 0.8657
+  },
+  "test": {
+   "n": 96,
+   "pass": 82,
+   "recall10": 81,
+   "rank_found": 81,
+   "pass_rate": 0.8542,
+   "recall10_rate": 0.8438,
+   "covers_rate": 0.8438
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 140,
+   "recall10": 139,
+   "rank_found": 139,
+   "pass_rate": 0.8589,
+   "recall10_rate": 0.8528,
+   "covers_rate": 0.8528
+  }
+ },
+ "fixed": [
+  "homo-34",
+  "homo-43",
+  "homo-47"
+ ],
+ "regressed": [
+  "abbr2-01",
+  "abbr2-03",
+  "abbr2-04",
+  "abbr2-05",
+  "abbr2-06",
+  "abbr2-11",
+  "abbr2-13",
+  "abbr2-16",
+  "abbr2-17",
+  "homo-06",
+  "homo-07",
+  "homo-08",
+  "homo-11",
+  "homo-13",
+  "homo-17",
+  "homo-23",
+  "homo-26",
+  "homo-31",
+  "homo-32",
+  "homo-41",
+  "homo-45"
+ ],
+ "fixed_detail": {
+  "homo-34": {
+   "input": "yonghufankuishuochangjushurudezhunquelvhaiyoutishengkongjian",
+   "expected": "用户反馈说长句输入的准确率还有提升空间",
+   "top1": "用户反馈说长句输入的准确率还有提升空间",
+   "rank": 1,
+   "category": "long_sentence_ctx",
+   "split": "dev"
+  },
+  "homo-43": {
+   "input": "zhebudianyingdejuqingbiwoxiangxiangdeyaojingcai",
+   "expected": "这部电影的剧情比我想象的要精彩",
+   "top1": "这部电影的剧情比我想象的要精彩",
+   "rank": 1,
+   "category": "long_sentence_ctx",
+   "split": "test"
+  },
+  "homo-47": {
+   "input": "zhegejijiedeliuganbijiaoyanzhongzhuyifanghu",
+   "expected": "这个季节的流感比较严重注意防护",
+   "top1": "这个季节的流感比较严重注意防护",
+   "rank": 1,
+   "category": "long_sentence_ctx",
+   "split": "test"
+  }
+ },
+ "regressed_detail": {
+  "abbr2-01": {
+   "input": "bj",
+   "expected": "北京",
+   "top1": "报价",
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-03": {
+   "input": "gz",
+   "expected": "广州",
+   "top1": "故障",
+   "category": "abbreviation",
+   "split": "dev"
+  },
+  "abbr2-04": {
+   "input": "sz",
+   "expected": "深圳",
+   "top1": "上涨",
+   "category": "abbreviation",
+   "split": "dev"
+  },
+  "abbr2-05": {
+   "input": "xz",
+   "expected": "现在",
+   "top1": "现状",
+   "category": "abbreviation",
+   "split": "dev"
+  },
+  "abbr2-06": {
+   "input": "jt",
+   "expected": "今天",
+   "top1": "镜头",
+   "category": "abbreviation",
+   "split": "dev"
+  },
+  "abbr2-11": {
+   "input": "shj",
+   "expected": "手机",
+   "top1": "商机",
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-13": {
+   "input": "gj",
+   "expected": "国家",
+   "top1": "工具",
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-16": {
+   "input": "dx",
+   "expected": "大学",
+   "top1": "对象",
+   "category": "abbreviation",
+   "split": "test"
+  },
+  "abbr2-17": {
+   "input": "xx",
+   "expected": "学习",
+   "top1": "谢谢",
+   "category": "abbreviation",
+   "split": "dev"
+  },
+  "homo-06": {
+   "input": "zhegewentiwoyijingfankuigeijishubumenle",
+   "expected": "这个问题我已经反馈给技术部门了",
+   "top1": "这个问题我已经反馈给技术部门乐",
+   "category": "long_sentence_ctx",
+   "split": "test"
+  },
+  "homo-07": {
+   "input": "xinbanbendeanzhuangbaoyijingshangchuandaowangpan",
+   "expected": "新版本的安装包已经上传到网盘",
+   "top1": "新版本的安装包一经上传到网盘",
+   "category": "long_sentence_ctx",
+   "split": "dev"
+  },
+  "homo-08": {
+   "input": "haizimingtianyaocanjiaxuexiaodeqizhongkaoshi",
+   "expected": "孩子明天要参加学校的期中考试",
+   "top1": "孩子明天要参加学校的其中考试",
+   "category": "long_sentence_ctx",
+   "split": "dev"
+  },
+  "homo-11": {
+   "input": "wodeshoujikuaimeidianlexuyaojiegechongdianqi",
+   "expected": "我的手机快没电了需要借个充电器",
+   "top1": "我的手机快没电了需要接个充电器",
+   "category": "long_sentence_ctx",
+   "split": "test"
+  },
+  "homo-13": {
+   "input": "mafannibangwoxiugaiyixiazhefenhetongdetiaokuan",
+   "expected": "麻烦你帮我修改一下这份合同的条款",
+   "top1": "麻烦你帮我修改一下这分合同的条款",
+   "category": "long_sentence_ctx",
+   "split": "test"
+  },
+  "homo-17": {
+   "input": "tameitianzaoshangliudianqichuangpaobubanxiaoshi",
+   "expected": "他每天早上六点起床跑步半小时",
+   "top1": "她每天早上六点起床跑步半小时",
+   "category": "long_sentence_ctx",
+   "split": "test"
+  },
+  "homo-23": {
+   "input": "womenzhengzaipinggujijiagongyingshangdebaojia",
+   "expected": "我们正在评估几家供应商的报价",
+   "top1": "我们正在评估计价供应商的报价",
+   "category": "long_sentence_ctx",
+   "split": "dev"
+  },
+  "homo-26": {
+   "input": "mamarangwoguonianhuijiadeshihoudaidiantechan",
+   "expected": "妈妈让我过年回家的时候带点特产",
+   "top1": "妈妈让我过年回家的事后带点特产",
+   "category": "long_sentence_ctx",
+   "split": "dev"
+  },
+  "homo-31": {
+   "input": "shurufadehouxuanpaixuduidazitiyanyingxianghenda",
+   "expected": "输入法的候选排序对打字体验影响很大",
+   "top1": "输入法的后续安排许对打字体验影响很大",
+   "category": "long_sentence_ctx",
+   "split": "test"
+  },
+  "homo-32": {
+   "input": "lixianmoxingtuilisudujuedingleshurushifouliuchang",
+   "expected": "离线模型推理速度决定了输入是否流畅",
+   "top1": "离线模型推理速度决定了输入时否流畅",
+   "category": "long_sentence_ctx",
+   "split": "dev"
+  },
+  "homo-41": {
+   "input": "tingshuoxinkaidenajiahuoguodianweidaohenzhengzong",
+   "expected": "听说新开的那家火锅店味道很正宗",
+   "top1": "听说新开的那架火锅店味道很正宗",
+   "category": "long_sentence_ctx",
+   "split": "dev"
+  },
+  "homo-45": {
+   "input": "qingdajiatiqianshifenzhongjinruhuiyishiqiandao",
+   "expected": "请大家提前十分钟进入会议室签到",
+   "top1": "请大家提前十分钟进入会议室前导",
+   "category": "long_sentence_ctx",
+   "split": "dev"
+  }
+ },
+ "probe_top1_changed": [
+  {
+   "id": "p_fail_znogguo",
+   "input": "znogguo",
+   "base_top": [
+    "总过",
+    "纵谷",
+    "总",
+    "宗",
+    "纵"
+   ],
+   "cur_top": [
+    "总国",
+    "总过",
+    "总果",
+    "纵谷",
+    "总"
+   ]
+  },
+  {
+   "id": "p_fail_docker_sent",
+   "input": "wozaidockerlitianjiapeizhi",
+   "base_top": [
+    "我在DOCKER里添加配置",
+    "我在",
+    "我再",
+    "握在",
+    "卧在"
+   ],
+   "cur_top": [
+    "我在DOCKER里天价配置",
+    "我在DOCKER里添加配置",
+    "我在DOCKER力添加配置",
+    "我在",
+    "我再"
+   ]
+  }
+ ],
+ "probe_top5_only_changed": [
+  {
+   "id": "p_nihap",
+   "input": "nihap",
+   "base_top5": [
+    "你好",
+    "你会安排",
+    "你哈皮",
+    "你好啊平",
+    "你好啊朋友"
+   ],
+   "cur_top5": [
+    "你好",
+    "你会安排",
+    "你还安排",
+    "你回安排",
+    "你好啊朋友"
+   ]
+  },
+  {
+   "id": "p_linux",
+   "input": "linux",
+   "base_top5": [
+    "Linux",
+    "LINUX DO",
+    "里奴性",
+    "狸奴下",
+    "狸奴"
+   ],
+   "cur_top5": [
+    "Linux",
+    "LINUX DO",
+    "狸奴下",
+    "狸奴笑",
+    "狸奴些"
+   ]
+  },
+  {
+   "id": "p_python",
+   "input": "python",
+   "base_top5": [
+    "python",
+    "pythonic",
+    "朋友通红",
+    "跑一趟红",
+    "平樱桃红"
+   ],
+   "cur_top5": [
+    "python",
+    "pythonic",
+    "培养天虹",
+    "聘用通红",
+    "配有通红"
+   ]
+  },
+  {
+   "id": "p_excel",
+   "input": "excel",
+   "base_top5": [
+    "excel",
+    "excellent",
+    "excellence",
+    "恶心策略",
+    "嗯新策略"
+   ],
+   "cur_top5": [
+    "excel",
+    "excellent",
+    "excellence",
+    "而下策略",
+    "而下测量"
+   ]
+  },
+  {
+   "id": "p_fail_mingtianjia",
+   "input": "mingtianjia",
+   "base_top5": [
+    "明天家",
+    "明添加",
+    "明天",
+    "命题",
+    "明体"
+   ],
+   "cur_top5": [
+    "明天家",
+    "明天价",
+    "明天加",
+    "明天",
+    "命题"
+   ]
+  },
+  {
+   "id": "p_fail_win_sent",
+   "input": "zaiWINDOWSxiuanzhuangruanjian",
+   "base_top5": [
+    "在WINDOWS修安装软件",
+    "在WINDOWS修按装软件",
+    "在WINDOWS修安装如按键",
+    "在",
+    "再"
+   ],
+   "cur_top5": [
+    "在WINDOWS修安装软件",
+    "在WINDOWS秀安装软件",
+    "在WINDOWS休安装软件",
+    "在",
+    "再"
+   ]
+  },
+  {
+   "id": "p_fail_ip_sent",
+   "input": "zhegeIPdizhizhiduoshao",
+   "base_top5": [
+    "这个IP地址值多少",
+    "这个IP地直至多少",
+    "这个IP地址只多少",
+    "这个",
+    "这歌"
+   ],
+   "cur_top5": [
+    "这个IP地址值多少",
+    "这个IP地址知多少",
+    "这个IP地址之多少",
+    "这个",
+    "这歌"
+   ]
+  },
+  {
+   "id": "p_word_xiuan",
+   "input": "xiuan",
+   "base_top5": [
+    "喜欢",
+    "修按",
+    "修",
+    "秀",
+    "休"
+   ],
+   "cur_top5": [
+    "喜欢",
+    "修按",
+    "秀按",
+    "休按",
+    "修"
+   ]
+  },
+  {
+   "id": "p_tok_mysql",
+   "input": "mysql",
+   "base_top5": [
+    "MySQL",
+    "没有睡权利",
+    "没有失去了",
+    "没有生气来",
+    "没有生气"
+   ],
+   "cur_top5": [
+    "MySQL",
+    "没有失去了",
+    "没有说起了",
+    "没有生气来",
+    "没有生气"
+   ]
+  },
+  {
+   "id": "p_tok_redis",
+   "input": "redis",
+   "base_top5": [
+    "Redis",
+    "redistribute",
+    "redistributed",
+    "redistribution",
+    "热第三"
+   ],
+   "cur_top5": [
+    "Redis",
+    "redistribute",
+    "redistributed",
+    "redistribution",
+    "热地上"
+   ]
+  },
+  {
+   "id": "p_tok_nginx",
+   "input": "nginx",
+   "base_top5": [
+    "Nginx",
+    "能够IP那些",
+    "能够",
+    "那个",
+    "哪个"
+   ],
+   "cur_top5": [
+    "Nginx",
+    "能够IP男性",
+    "那个IP男性",
+    "能够IP女性",
+    "能够"
+   ]
+  },
+  {
+   "id": "p_tok_ubuntu",
+   "input": "ubuntu",
+   "base_top5": [
+    "Ubuntu",
+    "UDP不能吐",
+    "UDP",
+    "URL"
+   ],
+   "cur_top5": [
+    "Ubuntu",
+    "UDP不能吐",
+    "URL不能吐",
+    "UDP步辇图",
+    "UDP"
+   ]
+  },
+  {
+   "id": "p_tok_chatgpt",
+   "input": "chatgpt",
+   "base_top5": [
+    "ChatGPT",
+    "插图高频头",
+    "差太过普通",
+    "插图",
+    "插头"
+   ],
+   "cur_top5": [
+    "ChatGPT",
+    "插图高频头",
+    "插头高频头",
+    "插图个平台",
+    "插图"
+   ]
+  },
+  {
+   "id": "p_tok_markdown",
+   "input": "markdown",
+   "base_top5": [
+    "markdown",
+    "骂人空洞为您",
+    "吗人口动物脑",
+    "骂人蝌蚪文你",
+    "骂人"
+   ],
+   "cur_top5": [
+    "markdown",
+    "骂人看懂我能",
+    "骂人可都为您",
+    "骂人看懂为您",
+    "骂人"
+   ]
+  },
+  {
+   "id": "p_tok_dockerfile",
+   "input": "dockerfile",
+   "base_top5": [
+    "Dockerfile",
+    "动冲口而发IP了",
+    "DOCKER放IP了",
+    "东出口而非IP了",
+    "DOCKER"
+   ],
+   "cur_top5": [
+    "Dockerfile",
+    "东冲口而发IP乐",
+    "东冲口而发IP了",
+    "动词可润肺IP乐",
+    "DOCKER"
+   ]
+  }
+ ],
+ "probe_total": 132
+}

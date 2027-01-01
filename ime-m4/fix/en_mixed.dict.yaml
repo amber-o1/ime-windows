@@ -1,0 +1,31 @@
+# Rime dictionary
+# encoding: utf-8
+# M3: lowercase English tokens imported into rime_ice so the speller can
+# segment them inside mixed Chinese/English input (e.g. wozaidockerli...).
+# Curated: tech words/acronyms whose lowercase input otherwise segments into
+# pinyin (or which are needed as sentence tokens). Not valid pinyin strings.
+---
+name: en_mixed
+version: "2027-01-01"
+sort: by_weight
+...
+DOCKER	docker	1
+Kubernetes	kubernetes	1
+API	api	1
+SDK	sdk	1
+HTTP	http	1
+HTTPS	https	1
+JSON	json	1
+YAML	yaml	1
+SQL	sql	1
+URL	url	1
+DNS	dns	1
+TCP	tcp	1
+UDP	udp	1
+SSH	ssh	1
+GPU	gpu	1
+CPU	cpu	1
+PDF	pdf	1
+APP	app	1
+IP	ip	1
+Bash	bash	1

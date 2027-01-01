@@ -1,0 +1,17 @@
+# ime-windows M4 rule/generation fixes + grammar model for rime_ice.
+# base: M2 (emoji off, max_sentences 3) + M3 (custom_phrase aliases, en_mixed) + M4 grammar.
+patch:
+  # M2: emoji candidates off by default
+  "switches/@3/reset": 0
+  # M2: multiple whole-sentence hypotheses
+  "translator/max_sentences": 3
+  # M4: octagram grammar model (wanxiang LTS; see ime-m4/reports/M4-grammar-research.md)
+  "grammar/language": wanxiang-lts-zh-hans
+  "grammar/collocation_max_length": 6
+  "grammar/collocation_min_length": 2
+  "grammar/collocation_penalty": -18
+  "grammar/non_collocation_penalty": -6
+  "grammar/weak_collocation_penalty": -100
+  "grammar/rear_penalty": -18
+  "translator/max_homophones": 8
+  "translator/contextual_suggestions": false

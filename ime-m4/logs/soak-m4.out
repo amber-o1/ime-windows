@@ -1,0 +1,8 @@
+samples: 61 exit: 0 alive: True
+  ws_mb        min=30.0 max=53.5 last=37.0
+  private_mb   min=58.8 max=71.5 last=63.0
+  handles      min=276 max=309 last=284
+  cpu_s        min=0.12 max=39.11 last=39.11
+  page_faults  min=8129 max=17680 last=17680
+  userdb_bytes min=8390 max=135907 last=135907
+meta: {"keys": 22545, "rounds": 135, "interval_ms": 70, "activate_hr": 0, "probe_tries": 0, "error": null, "started": "2027-01-01T16:31:31.5190615+08:00", "finished": "2027-01-01T17:00:53.1694005+08:00", "final_text": ""}

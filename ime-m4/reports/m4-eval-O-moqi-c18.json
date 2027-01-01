@@ -1,0 +1,227 @@
+{
+ "tag": "O-moqi-c18",
+ "exp": "E:\\WorkBuddyData\\2026-12-31-10-48-41\\ime-m4\\exp\\rime-m4gram",
+ "elapsed_cases_s": 7.14,
+ "elapsed_probes_s": 0.86,
+ "summary": {
+  "baseline": {
+   "n": 29,
+   "pass": 28,
+   "recall10": 27,
+   "rank_found": 27,
+   "pass_rate": 0.9655,
+   "recall10_rate": 0.931,
+   "covers_rate": 0.931
+  },
+  "dev": {
+   "n": 67,
+   "pass": 58,
+   "recall10": 58,
+   "rank_found": 58,
+   "pass_rate": 0.8657,
+   "recall10_rate": 0.8657,
+   "covers_rate": 0.8657
+  },
+  "test": {
+   "n": 96,
+   "pass": 83,
+   "recall10": 81,
+   "rank_found": 81,
+   "pass_rate": 0.8646,
+   "recall10_rate": 0.8438,
+   "covers_rate": 0.8438
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 141,
+   "recall10": 139,
+   "rank_found": 139,
+   "pass_rate": 0.865,
+   "recall10_rate": 0.8528,
+   "covers_rate": 0.8528
+  }
+ },
+ "ref_summary": {
+  "baseline": {
+   "n": 29,
+   "pass": 28,
+   "recall10": 27,
+   "rank_found": 27,
+   "pass_rate": 0.9655,
+   "recall10_rate": 0.931,
+   "covers_rate": 0.931
+  },
+  "dev": {
+   "n": 67,
+   "pass": 58,
+   "recall10": 58,
+   "rank_found": 58,
+   "pass_rate": 0.8657,
+   "recall10_rate": 0.8657,
+   "covers_rate": 0.8657
+  },
+  "test": {
+   "n": 96,
+   "pass": 82,
+   "recall10": 81,
+   "rank_found": 81,
+   "pass_rate": 0.8542,
+   "recall10_rate": 0.8438,
+   "covers_rate": 0.8438
+  },
+  "dev_test": {
+   "n": 163,
+   "pass": 140,
+   "recall10": 139,
+   "rank_found": 139,
+   "pass_rate": 0.8589,
+   "recall10_rate": 0.8528,
+   "covers_rate": 0.8528
+  }
+ },
+ "fixed": [
+  "homo-16"
+ ],
+ "regressed": [],
+ "fixed_detail": {
+  "homo-16": {
+   "input": "xiageyuewomenzhunbeibandaoyigegengdadebangongshi",
+   "expected": "下个月我们准备搬到一个更大的办公室",
+   "top1": "下个月我们准备搬到一个更大的办公室",
+   "rank": 1,
+   "category": "long_sentence_ctx",
+   "split": "test"
+  }
+ },
+ "regressed_detail": {},
+ "probe_top1_changed": [],
+ "probe_top5_only_changed": [
+  {
+   "id": "p_nihap",
+   "input": "nihap",
+   "base_top5": [
+    "你好",
+    "你会安排",
+    "你哈皮",
+    "你好啊平",
+    "你好啊朋友"
+   ],
+   "cur_top5": [
+    "你好",
+    "你会安排",
+    "你好啊平",
+    "你好啊朋友",
+    "你好啊"
+   ]
+  },
+  {
+   "id": "p_linux",
+   "input": "linux",
+   "base_top5": [
+    "Linux",
+    "LINUX DO",
+    "里奴性",
+    "狸奴下",
+    "狸奴"
+   ],
+   "cur_top5": [
+    "Linux",
+    "LINUX DO",
+    "狸奴下",
+    "里奴性",
+    "狸奴"
+   ]
+  },
+  {
+   "id": "p_python",
+   "input": "python",
+   "base_top5": [
+    "python",
+    "pythonic",
+    "朋友通红",
+    "跑一趟红",
+    "平樱桃红"
+   ],
+   "cur_top5": [
+    "python",
+    "pythonic",
+    "朋友通红",
+    "跑一趟红",
+    "跑一趟"
+   ]
+  },
+  {
+   "id": "p_excel",
+   "input": "excel",
+   "base_top5": [
+    "excel",
+    "excellent",
+    "excellence",
+    "恶心策略",
+    "嗯新策略"
+   ],
+   "cur_top5": [
+    "excel",
+    "excellent",
+    "excellence",
+    "恶心策略",
+    "而形成"
+   ]
+  },
+  {
+   "id": "p_fail_ip_sent",
+   "input": "zhegeIPdizhizhiduoshao",
+   "base_top5": [
+    "这个IP地址值多少",
+    "这个IP地直至多少",
+    "这个IP地址只多少",
+    "这个",
+    "这歌"
+   ],
+   "cur_top5": [
+    "这个IP地址值多少",
+    "这个IP地址只多少",
+    "这个IP地址之多少",
+    "这个",
+    "这歌"
+   ]
+  },
+  {
+   "id": "p_tok_mysql",
+   "input": "mysql",
+   "base_top5": [
+    "MySQL",
+    "没有睡权利",
+    "没有失去了",
+    "没有生气来",
+    "没有生气"
+   ],
+   "cur_top5": [
+    "MySQL",
+    "没有睡权利",
+    "没有失去了",
+    "没有生气",
+    "泖阳社区"
+   ]
+  },
+  {
+   "id": "p_tok_markdown",
+   "input": "markdown",
+   "base_top5": [
+    "markdown",
+    "骂人空洞为您",
+    "吗人口动物脑",
+    "骂人蝌蚪文你",
+    "骂人"
+   ],
+   "cur_top5": [
+    "markdown",
+    "骂人空洞为您",
+    "骂人蝌蚪文你",
+    "吗人口动物脑",
+    "骂人"
+   ]
+  }
+ ],
+ "probe_total": 132
+}
