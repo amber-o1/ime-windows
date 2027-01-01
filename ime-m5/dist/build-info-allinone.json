@@ -1,0 +1,12 @@
+{
+  "product_version": "0.18.0.0-m5",
+  "installer": "ime-windows-0.18.0.0-m5-allinone-setup.exe",
+  "installer_bytes": 336505992,
+  "installer_sha256": "2eb1d018333020f13d51b9d56ff976289ad63e1290151ac60f005e37870dc4b6",
+  "includes": [
+    "base M5 (M3+M4 fixes, no grammar)",
+    "wanxiang-lts-zh-hans.gram 383997996 B (CC-BY-4.0)"
+  ],
+  "model_sha256": "f524299e34277883f36068ec2cd036bac91d16656c39f66279c91408aa0a742b",
+  "built_at": "2027-01-01T19:59:34+0800"
+}
