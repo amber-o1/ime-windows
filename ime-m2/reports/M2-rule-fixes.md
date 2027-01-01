@@ -104,22 +104,36 @@ patch:
 - **同音长句 top1**：`max_sentences=3` 只把替代整句放进候选（召回提升），top1 仍由 Rime 句法模型决定；若要让正确整句排第一，仍需句法/语义重排（M2 已证 4M LM 不足，见 `M2-report.md`）。
 - 标点提交类用例（9 条）不受影响。
 
-## 4. 部署方法（待用户确认后执行）
+## 4. 实机应用（2026-12-31 18:40 已完成）
 
-**离线部署 / 手动部署到已安装的小狼毫：**
+**已应用到本机 `%APPDATA%\Rime`（小狼毫 0.18.0.0 / 安装目录 `E:\IME\WeaselM1`）：**
 
-1. 备份：复制 `%APPDATA%\Rime\rime_ice.custom.yaml`（若存在）与 `custom_phrase.txt` 到 `.bak`；
-2. 将 `ime-m2\fix\rime_ice.custom.yaml` 复制到 `%APPDATA%\Rime\rime_ice.custom.yaml`；
-3. 将 `ime-m2\fix\custom_phrase_m2.txt` 的内容追加到 `%APPDATA%\Rime\custom_phrase.txt` 末尾（避免重复追加）；
-4. 重新部署并重启服务：
-   ```powershell
-   & 'E:\IME\WeaselM1\WeaselDeployer.exe' /deploy
-   Get-Process WeaselServer -ErrorAction SilentlyContinue | Stop-Process -Force
-   Start-Process 'E:\IME\WeaselM1\WeaselServer.exe'
-   ```
-5. 真机验证：`zhonggu`→中国、`nihap`→你好、`nihao` 不再出现 👋、长句输入出现 3 条整句候选。
+1. 备份：原有 `custom_phrase.txt`、`user.yaml`、`weasel.custom.yaml`、`default.custom.yaml`、`installation.yaml` 及编译产物 `build/rime_ice.schema.yaml`、`build/default.yaml` 已存至 `ime-m2/logs/live-backup-before-rule-fix/`（应用前不存在 `rime_ice.custom.yaml`）；
+2. 复制 `ime-m2\fix\rime_ice.custom.yaml` → `%APPDATA%\Rime\rime_ice.custom.yaml`；
+3. 把 5 行别名追加到 `%APPDATA%\Rime\custom_phrase.txt` 末尾（该文件注释要求最后一行注释之后不得再写注释，故追加内容无注释头）；
+4. 停 `WeaselServer.exe /q` → `WeaselDeployer.exe /deploy`（耗时 237s，exit 0）→ 重新启动 `WeaselServer`（新 PID 30304）；
+5. 编译产物核对：`build/rime_ice.schema.yaml` 中 `emoji` 开关为 `reset: 0`、`translator.max_sentences: 3`，`user.yaml` 的 `last_build_time` 已更新；`custom_phrase` 为 stabledb，直接读 txt，无编译产物。
 
-**回滚**：删除 `%APPDATA%\Rime\rime_ice.custom.yaml`，从 `custom_phrase.txt` 删掉 5 行别名，再次 `/deploy` 并重启 `WeaselServer`。
+**真机输入验证**（`scripts/live_rule_probe.ps1` + `scripts/run_live_probe.py`，真实 TSF 注入 WinForms 文本框，字母后空格提交，结果 `logs/live-rule-fix-probe.json`）：**12/12 通过**
+
+| 类别 | 输入 | 提交结果 | 期望 |
+|---|---|---|---|
+| 修复 | zhonggu | 中国 | 中国 |
+| 修复 | beijin | 北京 | 北京 |
+| 修复 | niho | 你好 | 你好 |
+| 修复 | nihap | 你好 | 你好 |
+| 修复 | jintiantianqihenha | 今天天气很好 | 今天天气很好 |
+| 对照 | ha | 哈 | 哈 |
+| 对照 | gu | 古 | 古 |
+| 对照 | ho | 后 | 后 |
+| 对照 | pinggu | 评估 | 评估 |
+| 对照 | hao | 好 | 好 |
+| 对照 | pingguo | 苹果 | 苹果 |
+| 对照 | nihao | 你好 | 你好 |
+
+**回滚**：删除 `%APPDATA%\Rime\rime_ice.custom.yaml`，从 `custom_phrase.txt` 删掉 5 行别名（或直接用备份覆盖），再次 `/deploy` 并重启 `WeaselServer`。
+
+**未做**：M1 安装包 preset 未更新，重打包会改哈希并需重跑管理员安装测试（`E:\IME\run_m1_install_test.cmd`），待用户确认后再做。
 
 **纳入 M1 安装包（可选，后续）**：把上述两个文件加入 `ime-m1/packaging/stage/preset/rime-ice/`（或 `assets` 并在 NSIS 安装时复制到 `$APPDATA\Rime`）后重打包；会改变安装包哈希，需重跑一次安装测试（可用已备好的 `E:\IME\run_m1_install_test.cmd`）。
 

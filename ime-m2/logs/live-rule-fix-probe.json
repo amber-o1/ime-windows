@@ -1,0 +1,96 @@
+﻿{
+    "probe":  "live_rule_fix",
+    "pid":  39584,
+    "ts":  "2026-12-31 18:48:14",
+    "activate_hr":  0,
+    "panel_seen":  true,
+    "send_fails":  0,
+    "passed":  12,
+    "total":  12,
+    "results":  [
+                    {
+                        "id":  "fix-zhonggu",
+                        "keys":  "zhonggu",
+                        "expect":  "中国",
+                        "got":  "中国",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "fix-beijin",
+                        "keys":  "beijin",
+                        "expect":  "北京",
+                        "got":  "北京",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "fix-niho",
+                        "keys":  "niho",
+                        "expect":  "你好",
+                        "got":  "你好",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "fix-nihap",
+                        "keys":  "nihap",
+                        "expect":  "你好",
+                        "got":  "你好",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "fix-long",
+                        "keys":  "jintiantianqihenha",
+                        "expect":  "今天天气很好",
+                        "got":  "今天天气很好",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-ha",
+                        "keys":  "ha",
+                        "expect":  "哈",
+                        "got":  "哈",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-gu",
+                        "keys":  "gu",
+                        "expect":  "古",
+                        "got":  "古",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-ho",
+                        "keys":  "ho",
+                        "expect":  "后",
+                        "got":  "后",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-pinggu",
+                        "keys":  "pinggu",
+                        "expect":  "评估",
+                        "got":  "评估",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-hao",
+                        "keys":  "hao",
+                        "expect":  "好",
+                        "got":  "好",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-pingguo",
+                        "keys":  "pingguo",
+                        "expect":  "苹果",
+                        "got":  "苹果",
+                        "ok":  true
+                    },
+                    {
+                        "id":  "ctl-nihao",
+                        "keys":  "nihao",
+                        "expect":  "你好",
+                        "got":  "你好",
+                        "ok":  true
+                    }
+                ]
+}

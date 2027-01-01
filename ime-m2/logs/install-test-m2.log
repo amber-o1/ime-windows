@@ -1,0 +1,23 @@
+﻿[09:08:13.064] === M2 install test start (admin=True) ===
+[09:08:13.082] installer: E:\WorkBuddyData\2026-12-31-10-48-41\ime-m2\dist\ime-windows-0.18.0.0-m2-setup.exe
+[09:08:13.084] install dir: E:\IME\WeaselM1
+[09:08:13.086] expected: fix_yaml_sha=E2C41BE54BFB4CD3174EF43FBBD393C12A110552BD6AE4E47E2C56704D0C3C9C pristine_cp=1708 fix_phrase=92 expected_cp=1800
+[09:08:13.461] before: root=E:\IME\WeaselM1 version=0.18.0.0-m1 missing=preset\rime-ice\rime_ice.custom.yaml,preset\m2-fix\rime_ice.custom.yaml,preset\m2-fix\custom_phrase_m2.txt userRime=True
+[09:08:13.464] --- 0. preflight (simulate M1-era user data) ---
+[09:08:13.495] simulated M1-era user: yaml_exists=False cp_bytes=1708 cp_marker_count=0
+[09:08:13.498] --- A. silent install (upgrade from M1-era user data) ---
+[09:08:30.694] install exit=0 elapsed=17.2s
+[09:08:32.806] after install: dir=True missing= version=0.18.0.0-m2 root=E:\IME\WeaselM1 run= server=E:\IME\WeaselM1\WeaselServer.exe shortcuts=使用说明.lnk,卸载小狼毫.lnk,输入法设定.lnk,重新部署.lnk buildFiles=30
+[09:08:32.832] after install user fix: yaml_exists=True yaml_sha=E2C41BE54BFB4CD3174EF43FBBD393C12A110552BD6AE4E47E2C56704D0C3C9C cp_bytes=1800 marker=1 alias_counts=[1,1,1,1,1] bom=False
+[09:08:32.836] install-log: product=0.18.0.0-m2 m2_yaml=installed m2_phrase=appended preset_mode=kept_existing deploy=0
+[09:08:32.837] --- B. silent uninstall ---
+[09:08:40.012] uninstall exit=0 settled=True
+[09:08:41.162] after uninstall: dir=False dll32=False dll64=False root= uninstallKey=False run= server= shortcuts=False userRimeExists=True userFixYaml=True userCpBytes=1800
+[09:08:41.165] --- C. reinstall final state (idempotent step) ---
+[09:08:52.142] reinstall exit=0 elapsed=8.8s
+[09:08:52.145] final: dir=True missing= version=0.18.0.0-m2 server=E:\IME\WeaselM1\WeaselServer.exe buildFiles=30 userFixYaml=True userCpBytes=1800 marker=1 alias_counts=[1,1,1,1,1]
+[09:08:52.148] reinstall install-log: product=0.18.0.0-m2 m2_yaml=skipped_existing m2_phrase=present preset_mode=kept_existing deploy=0
+[09:08:52.150] --- D. live typing probe ---
+[09:09:07.954] probe: ran=True exit=0 passed=12/12
+[09:09:08.004] CHECKS: 41/41 passed; failed=[]
+[09:09:08.008] === M2 install test end ===

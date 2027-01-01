@@ -1,0 +1,23 @@
+{
+  "product_version": "0.18.0.0-m2",
+  "weasel_version": "0.18.0",
+  "build": "0",
+  "built_at": "2027-01-01T09:06:24+0800",
+  "installer": "ime-windows-0.18.0.0-m2-setup.exe",
+  "installer_bytes": 23535361,
+  "installer_sha256": "65243399abd2b47a1ec472c5be09a923341e8b3f5ff01e827c64b78acd7cb272",
+  "stage_files": 246,
+  "stage_bytes": 84542271,
+  "makensis": "E:\\WorkBuddyData\\2026-12-31-10-48-41\\ime-m0\\deps\\nsis\\nsis-3.10\\Bin\\makensis.exe",
+  "m2_fix": {
+    "source": "ime-m2/fix (repo: https://github.com/amber-o1/ime-windows, branch m2-offline)",
+    "config": "rime_ice.custom.yaml (emoji reset 0, max_sentences 3)",
+    "phrase_aliases": [
+      "中国/zhonggu",
+      "北京/beijin",
+      "你好/niho",
+      "你好/nihap",
+      "今天天气很好/jintiantianqihenha"
+    ]
+  }
+}

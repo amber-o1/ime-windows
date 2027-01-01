@@ -1,0 +1,27 @@
+MakeNSIS v3.10 - Copyright 1999-2023 Contributors
+See the file COPYING for license details.
+Credits can be found in the Users Manual.
+
+Command line defined: "WEASEL_VERSION=0.18.0"
+Command line defined: "WEASEL_BUILD=0"
+Command line defined: "PRODUCT_VERSION=0.18.0.0-m2"
+Processing config: E:\WorkBuddyData\2026-12-31-10-48-41\ime-m0\deps\nsis\nsis-3.10\nsisconf.nsh
+Processing script file: "E:\WorkBuddyData\2026-12-31-10-48-41\ime-m2\packaging\install-m2.nsi" (UTF8)
+
+Processed 1 file, writing output (x86-unicode):
+
+Output: "E:\WorkBuddyData\2026-12-31-10-48-41\ime-m2\dist\ime-windows-0.18.0.0-m2-setup.exe"
+Install: 4 pages (256 bytes), 2 sections (1 required) (4144 bytes), 703 instructions (19684 bytes), 576 strings (91414 bytes), 2 language tables (620 bytes).
+Uninstall: 3 pages (256 bytes), 1 section (2072 bytes), 281 instructions (7868 bytes), 219 strings (6268 bytes), 2 language tables (564 bytes).
+Datablock optimizer saved 35663 bytes (~0.0%).
+
+Using lzma (compress whole) compression.
+
+EXE header size:               54784 / 38912 bytes
+Install code:                          (116582 bytes)
+Install data:                          (84563286 bytes)
+Uninstall code+data:                   (79914 bytes)
+Compressed data:            23480573 / 84759782 bytes
+CRC (0x96FC6049):                  4 / 4 bytes
+
+Total size:                 23535361 / 84798698 bytes (27.7%)

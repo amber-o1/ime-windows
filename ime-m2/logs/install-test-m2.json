@@ -1,0 +1,481 @@
+﻿{
+    "started_at":  "2027-01-01T09:08:12.9200921+08:00",
+    "is_admin":  true,
+    "installer":  "E:\\WorkBuddyData\\2026-12-31-10-48-41\\ime-m2\\dist\\ime-windows-0.18.0.0-m2-setup.exe",
+    "install_dir":  "E:\\IME\\WeaselM1",
+    "user_rime":  "C:\\Users\\lenovo\\AppData\\Roaming\\Rime",
+    "steps":  {
+                  "install_exit":  0,
+                  "install_timed_out":  false,
+                  "install_seconds":  17.2,
+                  "uninstall_exit":  0,
+                  "uninstall_timed_out":  false,
+                  "uninstall_settled":  true,
+                  "reinstall_exit":  0,
+                  "reinstall_timed_out":  false,
+                  "reinstall_seconds":  8.8
+              },
+    "checks":  {
+                   "install_exit_zero":  true,
+                   "install_files_present":  true,
+                   "install_dir_registered":  true,
+                   "install_dir_value":  true,
+                   "uninstall_entry_written":  true,
+                   "uninstall_display_version_m2":  true,
+                   "run_value_written":  true,
+                   "installer_logged_run_value":  true,
+                   "installer_logged_product_version_m2":  true,
+                   "installer_setup_exit_zero":  true,
+                   "installer_deploy_exit_zero":  true,
+                   "system32_dll_installed":  true,
+                   "syswow64_dll_installed":  true,
+                   "startmenu_created":  true,
+                   "preset_copied_to_user_dir":  true,
+                   "deploy_build_generated":  true,
+                   "tsf_profile_listed":  true,
+                   "server_running_from_install_dir":  true,
+                   "preset_m2_yaml_present":  true,
+                   "preset_m2_phrase_has_aliases":  true,
+                   "upgrade_yaml_installed":  true,
+                   "upgrade_phrase_appended":  true,
+                   "user_yaml_valid":  true,
+                   "user_phrase_appended_clean":  true,
+                   "compiled_schema_patched":  true,
+                   "reinstall_yaml_skipped":  true,
+                   "reinstall_phrase_present":  true,
+                   "reinstall_idempotent":  true,
+                   "uninstall_exit_zero":  true,
+                   "uninstall_dir_removed":  true,
+                   "uninstall_system_dlls_removed":  true,
+                   "uninstall_registry_removed":  true,
+                   "uninstall_run_removed":  true,
+                   "uninstall_shortcuts_removed":  true,
+                   "uninstall_server_stopped":  true,
+                   "uninstall_keeps_user_data":  true,
+                   "uninstall_keeps_m2_fix":  true,
+                   "reinstall_exit_zero":  true,
+                   "reinstall_files_present":  true,
+                   "reinstall_server_running":  true,
+                   "live_probe_12_of_12":  true
+               },
+    "errors":  [
+
+               ],
+    "before":  {
+                   "install_dir_exists":  true,
+                   "missing_files":  [
+                                         "preset\\rime-ice\\rime_ice.custom.yaml",
+                                         "preset\\m2-fix\\rime_ice.custom.yaml",
+                                         "preset\\m2-fix\\custom_phrase_m2.txt"
+                                     ],
+                   "preset_yaml_sha256":  null,
+                   "preset_yaml_sha256_preset_copy":  null,
+                   "preset_phrase_bytes":  962,
+                   "preset_phrase_marker_count":  0,
+                   "preset_phrase_alias_counts":  [
+                                                      0,
+                                                      0,
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ],
+                   "preset_m2fix_phrase_sha256":  null,
+                   "system32_dll":  true,
+                   "syswow64_dll":  true,
+                   "system32_sha256":  "E7EFDED0EF89B811296B2DE87B4C467D62BE8B14C917695B6A3A931861374FFA",
+                   "syswow64_sha256":  "5EF5C30D73E8329B680B4E9BF2264A2DEBE7EE70D85C47694753A19EC8F417E5",
+                   "installed_dll_sha256":  "E7EFDED0EF89B811296B2DE87B4C467D62BE8B14C917695B6A3A931861374FFA",
+                   "installed_x86_dll_sha256":  "5EF5C30D73E8329B680B4E9BF2264A2DEBE7EE70D85C47694753A19EC8F417E5",
+                   "reg_weasel_root":  "E:\\IME\\WeaselM1",
+                   "reg_install_dir":  "E:\\IME\\WeaselM1",
+                   "uninstall_key":  {
+                                         "DisplayName":  "小狼毫输入法",
+                                         "DisplayVersion":  "0.18.0.0-m1",
+                                         "UninstallString":  "\"E:\\IME\\WeaselM1\\uninstall.exe\"",
+                                         "InstallLocation":  "E:\\IME\\WeaselM1"
+                                     },
+                   "run_value":  null,
+                   "startmenu_exists":  true,
+                   "startmenu_files":  [
+                                           "使用说明.lnk",
+                                           "卸载小狼毫.lnk",
+                                           "输入法设定.lnk",
+                                           "重新部署.lnk"
+                                       ],
+                   "user_rime_exists":  true,
+                   "user_rime_schema":  true,
+                   "user_fix":  {
+                                    "yaml_exists":  true,
+                                    "yaml_sha256":  "E2C41BE54BFB4CD3174EF43FBBD393C12A110552BD6AE4E47E2C56704D0C3C9C",
+                                    "yaml_has_reset0":  true,
+                                    "yaml_has_max_sentences":  true,
+                                    "cp_exists":  true,
+                                    "cp_bytes":  1800,
+                                    "cp_sha256":  "C60C2D164905B57DB973239572F6EFDA258A82835D8C80557B1A8CA0A30ED132",
+                                    "cp_has_bom":  false,
+                                    "cp_marker_count":  1,
+                                    "cp_alias_counts":  [
+                                                            1,
+                                                            1,
+                                                            1,
+                                                            1,
+                                                            1
+                                                        ]
+                                },
+                   "deploy_build_files":  30,
+                   "deploy_rime_ice_files":  [
+                                                 "rime_ice.prism.bin",
+                                                 "rime_ice.table.bin",
+                                                 "rime_ice.reverse.bin",
+                                                 "rime_ice.schema.yaml"
+                                             ],
+                   "user_rime_dirs":  [
+                                          "build",
+                                          "cn_dicts",
+                                          "en_dicts",
+                                          "lua",
+                                          "opencc",
+                                          "others",
+                                          "rime_ice.userdb"
+                                      ],
+                   "compiled_schema_has_max_sentences_3":  true,
+                   "compiled_schema_emoji_reset0":  true,
+                   "install_log":  {
+                                       "install_dir":  "E:\\IME\\WeaselM1",
+                                       "preset_xcopy_exit":  "",
+                                       "run_value_written":  "\"E:\\IME\\WeaselM1\\WeaselServer.exe\"",
+                                       "product_version":  "0.18.0.0-m1",
+                                       "preset_mode":  "kept_existing",
+                                       "weasel_setup_exit":  "0",
+                                       "deploy_exit":  "0"
+                                   },
+                   "weasel_server_path":  "E:\\IME\\WeaselM1\\WeaselServer.exe",
+                   "tsf_profile_listed":  true
+               },
+    "simulated_m1_user":  {
+                              "yaml_exists":  false,
+                              "yaml_sha256":  null,
+                              "yaml_has_reset0":  false,
+                              "yaml_has_max_sentences":  false,
+                              "cp_exists":  true,
+                              "cp_bytes":  1708,
+                              "cp_sha256":  "DD344D785F7244C79FEE1A1601CD7F928FB3CCE8DAD66D3E1DFA4962BA59B0D7",
+                              "cp_has_bom":  false,
+                              "cp_marker_count":  0,
+                              "cp_alias_counts":  [
+                                                      0,
+                                                      0,
+                                                      0,
+                                                      0,
+                                                      0
+                                                  ]
+                          },
+    "after_install":  {
+                          "install_dir_exists":  true,
+                          "missing_files":  [
+
+                                            ],
+                          "preset_yaml_sha256":  "E2C41BE54BFB4CD3174EF43FBBD393C12A110552BD6AE4E47E2C56704D0C3C9C",
+                          "preset_yaml_sha256_preset_copy":  "E2C41BE54BFB4CD3174EF43FBBD393C12A110552BD6AE4E47E2C56704D0C3C9C",
+                          "preset_phrase_bytes":  1026,
+                          "preset_phrase_marker_count":  1,
+                          "preset_phrase_alias_counts":  [
+                                                             1,
+                                                             1,
+                                                             1,
+                                                             1,
+                                                             1
+                                                         ],
+                          "preset_m2fix_phrase_sha256":  "436B841404072759A2FC96B706F00F9FC7AFA8727F36865A056F4B3DB1B481CC",
+                          "system32_dll":  true,
+                          "syswow64_dll":  true,
+                          "system32_sha256":  "E7EFDED0EF89B811296B2DE87B4C467D62BE8B14C917695B6A3A931861374FFA",
+                          "syswow64_sha256":  "5EF5C30D73E8329B680B4E9BF2264A2DEBE7EE70D85C47694753A19EC8F417E5",
+                          "installed_dll_sha256":  "E7EFDED0EF89B811296B2DE87B4C467D62BE8B14C917695B6A3A931861374FFA",
+                          "installed_x86_dll_sha256":  "5EF5C30D73E8329B680B4E9BF2264A2DEBE7EE70D85C47694753A19EC8F417E5",
+                          "reg_weasel_root":  "E:\\IME\\WeaselM1",
+                          "reg_install_dir":  "E:\\IME\\WeaselM1",
+                          "uninstall_key":  {
+                                                "DisplayName":  "小狼毫输入法",
+                                                "DisplayVersion":  "0.18.0.0-m2",
+                                                "UninstallString":  "\"E:\\IME\\WeaselM1\\uninstall.exe\"",
+                                                "InstallLocation":  "E:\\IME\\WeaselM1"
+                                            },
+                          "run_value":  null,
+                          "startmenu_exists":  true,
+                          "startmenu_files":  [
+                                                  "使用说明.lnk",
+                                                  "卸载小狼毫.lnk",
+                                                  "输入法设定.lnk",
+                                                  "重新部署.lnk"
+                                              ],
+                          "user_rime_exists":  true,
+                          "user_rime_schema":  true,
+                          "user_fix":  {
+                                           "yaml_exists":  true,
+                                           "yaml_sha256":  "E2C41BE54BFB4CD3174EF43FBBD393C12A110552BD6AE4E47E2C56704D0C3C9C",
+                                           "yaml_has_reset0":  true,
+                                           "yaml_has_max_sentences":  true,
+                                           "cp_exists":  true,
+                                           "cp_bytes":  1800,
+                                           "cp_sha256":  "C60C2D164905B57DB973239572F6EFDA258A82835D8C80557B1A8CA0A30ED132",
+                                           "cp_has_bom":  false,
+                                           "cp_marker_count":  1,
+                                           "cp_alias_counts":  [
+                                                                   1,
+                                                                   1,
+                                                                   1,
+                                                                   1,
+                                                                   1
+                                                               ]
+                                       },
+                          "deploy_build_files":  30,
+                          "deploy_rime_ice_files":  [
+                                                        "rime_ice.prism.bin",
+                                                        "rime_ice.table.bin",
+                                                        "rime_ice.reverse.bin",
+                                                        "rime_ice.schema.yaml"
+                                                    ],
+                          "user_rime_dirs":  [
+                                                 "build",
+                                                 "cn_dicts",
+                                                 "en_dicts",
+                                                 "lua",
+                                                 "opencc",
+                                                 "others",
+                                                 "rime_ice.userdb"
+                                             ],
+                          "compiled_schema_has_max_sentences_3":  true,
+                          "compiled_schema_emoji_reset0":  true,
+                          "install_log":  {
+                                              "install_dir":  "E:\\IME\\WeaselM1",
+                                              "deploy_exit":  "0",
+                                              "m2_custom_phrase":  "appended",
+                                              "preset_xcopy_exit":  "",
+                                              "run_value_written":  "\"E:\\IME\\WeaselM1\\WeaselServer.exe\"",
+                                              "product_version":  "0.18.0.0-m2",
+                                              "preset_mode":  "kept_existing",
+                                              "weasel_setup_exit":  "0",
+                                              "m2_custom_yaml":  "installed"
+                                          },
+                          "weasel_server_path":  "E:\\IME\\WeaselM1\\WeaselServer.exe",
+                          "tsf_profile_listed":  true
+                      },
+    "after_uninstall":  {
+                            "install_dir_exists":  false,
+                            "missing_files":  [
+                                                  "WeaselServer.exe",
+                                                  "WeaselDeployer.exe",
+                                                  "WeaselSetup.exe",
+                                                  "rime.dll",
+                                                  "WinSparkle.dll",
+                                                  "weasel.dll",
+                                                  "weaselx64.dll",
+                                                  "uninstall.exe",
+                                                  "README.txt",
+                                                  "LICENSE.txt",
+                                                  "THIRD-PARTY-NOTICES.md",
+                                                  "data\\weasel.yaml",
+                                                  "data\\essay.txt",
+                                                  "data\\opencc\\TSCharacters.ocd2",
+                                                  "preset\\rime-ice\\rime_ice.schema.yaml",
+                                                  "preset\\rime-ice\\default.yaml",
+                                                  "preset\\rime-ice\\rime_ice.custom.yaml",
+                                                  "preset\\rime-ice\\custom_phrase.txt",
+                                                  "preset\\m2-fix\\rime_ice.custom.yaml",
+                                                  "preset\\m2-fix\\custom_phrase_m2.txt",
+                                                  "licenses\\rime-ice-GPL-3.0.txt",
+                                                  "licenses\\librime-BSD-3-Clause.txt",
+                                                  "licenses\\OpenCC-Apache-2.0.txt",
+                                                  "Win32\\WeaselServer.exe",
+                                                  "Win32\\rime.dll"
+                                              ],
+                            "preset_yaml_sha256":  null,
+                            "preset_yaml_sha256_preset_copy":  null,
+                            "preset_phrase_bytes":  0,
+                            "preset_phrase_marker_count":  0,
+                            "preset_phrase_alias_counts":  [
+
+                                                           ],
+                            "preset_m2fix_phrase_sha256":  null,
+                            "system32_dll":  false,
+                            "syswow64_dll":  false,
+                            "system32_sha256":  null,
+                            "syswow64_sha256":  null,
+                            "installed_dll_sha256":  null,
+                            "installed_x86_dll_sha256":  null,
+                            "reg_weasel_root":  null,
+                            "reg_install_dir":  null,
+                            "uninstall_key":  null,
+                            "run_value":  null,
+                            "startmenu_exists":  false,
+                            "startmenu_files":  null,
+                            "user_rime_exists":  true,
+                            "user_rime_schema":  true,
+                            "user_fix":  {
+                                             "yaml_exists":  true,
+                                             "yaml_sha256":  "E2C41BE54BFB4CD3174EF43FBBD393C12A110552BD6AE4E47E2C56704D0C3C9C",
+                                             "yaml_has_reset0":  true,
+                                             "yaml_has_max_sentences":  true,
+                                             "cp_exists":  true,
+                                             "cp_bytes":  1800,
+                                             "cp_sha256":  "C60C2D164905B57DB973239572F6EFDA258A82835D8C80557B1A8CA0A30ED132",
+                                             "cp_has_bom":  false,
+                                             "cp_marker_count":  1,
+                                             "cp_alias_counts":  [
+                                                                     1,
+                                                                     1,
+                                                                     1,
+                                                                     1,
+                                                                     1
+                                                                 ]
+                                         },
+                            "deploy_build_files":  30,
+                            "deploy_rime_ice_files":  [
+                                                          "rime_ice.prism.bin",
+                                                          "rime_ice.table.bin",
+                                                          "rime_ice.reverse.bin",
+                                                          "rime_ice.schema.yaml"
+                                                      ],
+                            "user_rime_dirs":  [
+                                                   "build",
+                                                   "cn_dicts",
+                                                   "en_dicts",
+                                                   "lua",
+                                                   "opencc",
+                                                   "others",
+                                                   "rime_ice.userdb"
+                                               ],
+                            "compiled_schema_has_max_sentences_3":  true,
+                            "compiled_schema_emoji_reset0":  true,
+                            "install_log":  null,
+                            "weasel_server_path":  null,
+                            "tsf_profile_listed":  false
+                        },
+    "final":  {
+                  "install_dir_exists":  true,
+                  "missing_files":  [
+
+                                    ],
+                  "preset_yaml_sha256":  "E2C41BE54BFB4CD3174EF43FBBD393C12A110552BD6AE4E47E2C56704D0C3C9C",
+                  "preset_yaml_sha256_preset_copy":  "E2C41BE54BFB4CD3174EF43FBBD393C12A110552BD6AE4E47E2C56704D0C3C9C",
+                  "preset_phrase_bytes":  1026,
+                  "preset_phrase_marker_count":  1,
+                  "preset_phrase_alias_counts":  [
+                                                     1,
+                                                     1,
+                                                     1,
+                                                     1,
+                                                     1
+                                                 ],
+                  "preset_m2fix_phrase_sha256":  "436B841404072759A2FC96B706F00F9FC7AFA8727F36865A056F4B3DB1B481CC",
+                  "system32_dll":  true,
+                  "syswow64_dll":  true,
+                  "system32_sha256":  "E7EFDED0EF89B811296B2DE87B4C467D62BE8B14C917695B6A3A931861374FFA",
+                  "syswow64_sha256":  "5EF5C30D73E8329B680B4E9BF2264A2DEBE7EE70D85C47694753A19EC8F417E5",
+                  "installed_dll_sha256":  "E7EFDED0EF89B811296B2DE87B4C467D62BE8B14C917695B6A3A931861374FFA",
+                  "installed_x86_dll_sha256":  "5EF5C30D73E8329B680B4E9BF2264A2DEBE7EE70D85C47694753A19EC8F417E5",
+                  "reg_weasel_root":  "E:\\IME\\WeaselM1",
+                  "reg_install_dir":  "E:\\IME\\WeaselM1",
+                  "uninstall_key":  {
+                                        "DisplayName":  "小狼毫输入法",
+                                        "DisplayVersion":  "0.18.0.0-m2",
+                                        "UninstallString":  "\"E:\\IME\\WeaselM1\\uninstall.exe\"",
+                                        "InstallLocation":  "E:\\IME\\WeaselM1"
+                                    },
+                  "run_value":  null,
+                  "startmenu_exists":  true,
+                  "startmenu_files":  [
+                                          "使用说明.lnk",
+                                          "卸载小狼毫.lnk",
+                                          "输入法设定.lnk",
+                                          "重新部署.lnk"
+                                      ],
+                  "user_rime_exists":  true,
+                  "user_rime_schema":  true,
+                  "user_fix":  {
+                                   "yaml_exists":  true,
+                                   "yaml_sha256":  "E2C41BE54BFB4CD3174EF43FBBD393C12A110552BD6AE4E47E2C56704D0C3C9C",
+                                   "yaml_has_reset0":  true,
+                                   "yaml_has_max_sentences":  true,
+                                   "cp_exists":  true,
+                                   "cp_bytes":  1800,
+                                   "cp_sha256":  "C60C2D164905B57DB973239572F6EFDA258A82835D8C80557B1A8CA0A30ED132",
+                                   "cp_has_bom":  false,
+                                   "cp_marker_count":  1,
+                                   "cp_alias_counts":  [
+                                                           1,
+                                                           1,
+                                                           1,
+                                                           1,
+                                                           1
+                                                       ]
+                               },
+                  "deploy_build_files":  30,
+                  "deploy_rime_ice_files":  [
+                                                "rime_ice.prism.bin",
+                                                "rime_ice.table.bin",
+                                                "rime_ice.reverse.bin",
+                                                "rime_ice.schema.yaml"
+                                            ],
+                  "user_rime_dirs":  [
+                                         "build",
+                                         "cn_dicts",
+                                         "en_dicts",
+                                         "lua",
+                                         "opencc",
+                                         "others",
+                                         "rime_ice.userdb"
+                                     ],
+                  "compiled_schema_has_max_sentences_3":  true,
+                  "compiled_schema_emoji_reset0":  true,
+                  "install_log":  {
+                                      "install_dir":  "E:\\IME\\WeaselM1",
+                                      "deploy_exit":  "0",
+                                      "m2_custom_phrase":  "present",
+                                      "preset_xcopy_exit":  "",
+                                      "run_value_written":  "\"E:\\IME\\WeaselM1\\WeaselServer.exe\"",
+                                      "product_version":  "0.18.0.0-m2",
+                                      "preset_mode":  "kept_existing",
+                                      "weasel_setup_exit":  "0",
+                                      "m2_custom_yaml":  "skipped_existing"
+                                  },
+                  "weasel_server_path":  "E:\\IME\\WeaselM1\\WeaselServer.exe",
+                  "tsf_profile_listed":  true
+              },
+    "probe":  {
+                  "ran":  true,
+                  "exit":  0,
+                  "passed":  12,
+                  "total":  12,
+                  "path":  "E:\\WorkBuddyData\\2026-12-31-10-48-41\\ime-m2\\logs\\live-rule-fix-probe-after-m2-install.json"
+              },
+    "failed_checks":  [
+
+                      ],
+    "install_log_after_install":  {
+                                      "install_dir":  "E:\\IME\\WeaselM1",
+                                      "deploy_exit":  "0",
+                                      "m2_custom_phrase":  "appended",
+                                      "preset_xcopy_exit":  "",
+                                      "run_value_written":  "\"E:\\IME\\WeaselM1\\WeaselServer.exe\"",
+                                      "product_version":  "0.18.0.0-m2",
+                                      "preset_mode":  "kept_existing",
+                                      "weasel_setup_exit":  "0",
+                                      "m2_custom_yaml":  "installed"
+                                  },
+    "install_log_final":  {
+                              "install_dir":  "E:\\IME\\WeaselM1",
+                              "deploy_exit":  "0",
+                              "m2_custom_phrase":  "present",
+                              "preset_xcopy_exit":  "",
+                              "run_value_written":  "\"E:\\IME\\WeaselM1\\WeaselServer.exe\"",
+                              "product_version":  "0.18.0.0-m2",
+                              "preset_mode":  "kept_existing",
+                              "weasel_setup_exit":  "0",
+                              "m2_custom_yaml":  "skipped_existing"
+                          },
+    "run_value_live_after_install":  null,
+    "run_value_live_final":  null,
+    "finished_at":  "2027-01-01T09:09:08.0021816+08:00"
+}

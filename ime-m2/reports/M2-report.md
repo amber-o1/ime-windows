@@ -1,7 +1,7 @@
 # M2 报告：离线数据与轻量重排模型（ime-windows 0.18.0.0-m2）
 
-- 日期：2026-12-31
-- 范围：A 轨（Rime / Weasel，GPL-3.0）M2：评测集 v2、离线候选导出、4M / 31.5M 级字符语言模型、ONNX 导出与 CPU 延迟基准、离线解码原型；**不改 Weasel/Rime 源码、不装系统输入法**。
+- 日期：2026-12-31（离线评测与规则修复）；2027-01-01（实机应用与 M2 发行版）
+- 范围：A 轨（Rime / Weasel，GPL-3.0）M2：评测集 v2、离线候选导出、4M / 31.5M 级字符语言模型、ONNX 导出与 CPU 延迟基准、离线解码原型、规则/生成修复及其实机应用与发行版打包；**不改 Weasel/Rime C++ 源码**。
 - 环境：Windows 11，i7-13650HX（14C/20T），RTX 4060 8GB（未用），CPU torch 2.16.0、onnxruntime 1.32.0、onnx 1.24.0、pypinyin 0.56.0，Python 3.13.14（`ime-m2/.venv`）。
 
 ## 0. 结论摘要
@@ -14,7 +14,9 @@
 | M2-4 离线评测 | ⚠️ **纯 LM 重排无净收益**：4M dev+test 130/163（0 fixed/0 regressed），31M 129/163（1 fixed/2 regressed）；`emoji_filter` 的规则收益是当前唯一确定的增量 |
 | M2-4 延迟（M3 门槛②初判） | ✅ 4M 同步预算可行（8t B10×L8 p95 4.31ms / B20×L16 p95 11.29ms；1t 最坏 41.26ms 超 30ms）；❌ 31M 同步不可行（1t B10×L8 p95 71.9ms、8t 21.3ms）→ 必须异步 |
 | 离线解码原型 | ❌ 4M LM 驱动的词典格 n-best 解码 2/57（Rime 37/57）；n-best 覆盖期望仅 6/57。仅词典语料训练的字符 LM 无法替代 Rime 句法模型 |
-| 总体判定 | **M2 基础设施与延迟门槛达成；准确率目标未达成（负结果）**。M3 若继续神经重排，必须先解决训练数据（真实句级中文语料）或改用更强句式结构；否则优先做规则修复与候选生成改造 |
+| M2 规则/生成修复 | ✅ 纯 Rime 配置：emoji 默认关闭 + `max_sentences: 3` + 5 条精确编码别名；dev+test **129 → 134/163（0.822）**，fixed 7 / regressed 0，top5 符号槽 38→0 |
+| M2 实机与发行版 | ✅ 已应用到 `%APPDATA%\Rime`（探针 12/12）；`ime-windows-0.18.0.0-m2-setup.exe` 23,535,361 B sha256 `65243399…cb272`；管理员端到端安装测试 **41/41**（见 §7、`M2-release.md`） |
+| 总体判定 | **M2 基础设施与延迟门槛达成；神经重排准确率目标未达成（负结果），改以规则/生成修复取得 +5 确定收益并已交付实机与发行版**。M3 若继续神经重排，必须先解决训练数据（真实句级中文语料）或改用更强句式结构 |
 
 ## 1. 数据集与评测集 v2
 
@@ -162,3 +164,15 @@ LM 重排（`eval_rerank.py`）：先过滤符号；对 `preedit` 音节数 ≥2
 - 模型：`models/lm_4m.pt/.onnx/.onnx.data/_int8.onnx`、`models/lm_31m.pt/.onnx/.onnx.data/_int8.onnx`
 - 报告：`reports/baseline-eval-v2.{json,md}`、`reports/rerank-eval.{json,md}`、`reports/latency-onnx.{json,md}`、`reports/neural-decoder-proto.{json,md}`、本报告
 - 脚本与工具：`scripts/*.py`、`tools/rime_dump.cpp` 等（见 `README.md`）
+
+## 7. M2 发行版与实机验收（2027-01-01）
+
+详见 `M2-release.md` 与 `M2-rule-fixes.md` §4。要点：
+
+- **规则/生成修复**（`fix/rime_ice.custom.yaml` + `fix/custom_phrase_m2.txt`）：
+  - 离线（干净副本重编译）：dev+test 129 → **134/163**，baseline 23→25，dev 55→58，test 74→76，fixed 7（abbr2-17、mixed2-14、typo-01、typo-02、typo2-05、typo2-09、typo2-14），regressed 0，recall@10 123→134，top5 符号槽 38→0；全局 algebra 方案因误伤普通输入（ha/gu/ho/pinggu 等）已否决。
+  - 实机应用：备份 `logs/live-backup-before-rule-fix/` → 写入 `%APPDATA%\Rime` → `WeaselDeployer /deploy` 237s exit 0 → 编译产物核对 `reset: 0` / `max_sentences: 3` → 实机探针（`scripts/live_rule_probe.ps1`）**12/12**。
+- **M2 安装包**：`packaging/`（自 M1 脚本派生）→ `dist/ime-windows-0.18.0.0-m2-setup.exe` 23,535,361 B，sha256 `65243399abd2b47a1ec472c5be09a923341e8b3f5ff01e827c64b78acd7cb272`，payload 246 文件 / 84.5 MB（较 M1 +3 文件：`preset/rime-ice/rime_ice.custom.yaml`、`preset/m2-fix/{rime_ice.custom.yaml,custom_phrase_m2.txt}`；preset 的 `custom_phrase.txt` 已内置 5 别名）。
+  - 安装行为：新用户复制带修复的 preset；已有用户幂等应用（缺 yaml 才写入、短语缺 `jintiantianqihenha` 标记才追加，不覆盖用户自定义），随后部署；`install-log.txt` 新增 `m2_custom_yaml` / `m2_custom_phrase`。
+- **管理员端到端测试**（`scripts/install_test_m2.ps1`，入口 `E:\IME\run_m2_install_test.cmd`）：**41/41 通过**（`logs/install-test-m2.json`）。流程：模拟 M1 旧用户（移除 yaml、恢复 1708B 原始短语）→ 静默安装（原地升级 `E:\IME\WeaselM1`，17.2s，`m2_custom_yaml=installed`、`m2_custom_phrase=appended`，用户短语 1800 B 无 BOM、5 别名各 1 次，编译产物生效）→ 静默卸载（保留用户修复文件）→ 重装（8.8s，幂等 `skipped_existing`/`present`，仍 1800 B）→ 实机探针 **12/12**。
+- **遗留/未做**：模型未集成（M3 再议）；小写英文混输识别与同音长句 top1 重排未做；M2 分支归档在本地 `m2-offline`，尚未推送远端 fork（需新 PAT）；`E:\IME\WeaselM1` 已由 M2 安装包原地升级为 `0.18.0.0-m2`。
